@@ -1,0 +1,3 @@
+Billington, J., Dowrick, C., Hamer, A., Robinson, J., & Williams, C. (2010). An investigation into the therapeutic benefits of reading in relation to depression and well-being. Liverpool: The Reader Organization, Liverpool Health Inequalities Research Centre. 
+
+Flores Guerrero, D. (2016). La importancia e impacto de la lectura, redacción y pensamiento crítico en la educación superior. Zona próxima, (24), 128-135. 
