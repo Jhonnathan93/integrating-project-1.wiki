@@ -28,3 +28,8 @@ When users read books that they find appealing and enriching, they become more w
 Moreover, the act of reading itself stimulates cognitive processes, enhances vocabulary, and strengthens language ability, contributing to improved communication both in written and spoken forms. By appreciating different viewpoints and narratives, readers become more receptive to alternative ideas and are better equipped to engage in meaningful conversations with people from diverse backgrounds. 
 
 As a result, a platform that offers personalized book recommendations has the potential to be a catalyst for personal growth, intellectual stimulation, and improved communication skills. By connecting users with books that resonate with their interests and aspirations, such a platform can empower individuals to become more thoughtful, creative, and open-minded contributors to both their personal lives and society. 
+
+
+_Billington, J., Dowrick, C., Hamer, A., Robinson, J., & Williams, C. (2010). An investigation into the therapeutic benefits of reading in relation to depression and well-being. Liverpool: The Reader Organization, Liverpool Health Inequalities Research Centre. _
+
+_Flores Guerrero, D. (2016). La importancia e impacto de la lectura, redacción y pensamiento crítico en la educación superior. Zona próxima, (24), 128-135._
