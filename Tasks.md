@@ -20,3 +20,4 @@
 17. The system **Won't** let any user have the option to leave reviews about books. 
 18. The system **Won't** support from the web page purchases of books. 
 19. The system **Shouldn't** offer social media integration 
+20. The system **Could** allow the user to enter the books that he already read through photos
