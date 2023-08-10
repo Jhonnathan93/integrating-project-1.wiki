@@ -1,6 +1,6 @@
 # Semana 2
 ## Manuela:
-No se comenzó el proyecto ya que no hubo clase
+The project was not started since there was no class last week.
 ## Santiago:
 No se realizó trabajo debido que la semana anterior no hubo clase, sin embargo para la semana siguiente tengo planeado revisar los documentos que ha empezado a subir la profesora en interactiva y realizar las tareas que nos dejó en clase.
 ## Jhonnathan:
@@ -14,9 +14,9 @@ So far, it has been difficult to define clearly the solution that is going to be
 We plan on researching more about the available tools and resources to be able to make a delimited plan. 
 
 ## Santiago:
-last week I started looking the slides the professor upload to interactiva virtual. I wrote some key ideas about the deliverys and how the sprints are going to be.
+Last week I started looking at the slides the professor uploaded to interactiva virtual. I wrote some key ideas about the deliveries and how the sprints are going to be.
 This week I want to keep investigating about the metodology of the class and what we are doing for this sprint. The professor gave us some tasks and I have doubts about the activities.
-I told the teacher assistant I have some issues so we're going to have a meeting. I will keep readking the slides and searching information on the internet because one of the tasks was looking for why our product solves a problem, which solutions are related of our problem, etc.
+I told the teacher assistant I have some issues so we're going to have a meeting. I will keep reading the slides and searching information on the internet because one of the tasks was looking for why our product solves a problem, which solutions are related of our problem, etc.
 
 ## Jhonnathan:
 All the work carried out from the beginning of the semester up to this point has been oriented towards defining the project. We have been considering potential ways to address the stated issues. Notably, we have established a comprehensive list of requirements that serve both as a blueprint and a framework, delineating the scope of our project.
