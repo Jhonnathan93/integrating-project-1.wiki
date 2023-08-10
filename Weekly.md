@@ -2,7 +2,7 @@
 ## Manuela:
 The project was not started since there was no class last week.
 ## Santiago:
-No se realizó trabajo debido que la semana anterior no hubo clase, sin embargo para la semana siguiente tengo planeado revisar los documentos que ha empezado a subir la profesora en interactiva y realizar las tareas que nos dejó en clase.
+There was no work done since there was no class last week. Yet, for next week I plan on reading the documents that the teacher uploaded to interactiva virtual and do the homework that she assigned during class.
 ## Jhonnathan:
 No progress was made during the past week because we didn't have class. 
 # Semana 3
