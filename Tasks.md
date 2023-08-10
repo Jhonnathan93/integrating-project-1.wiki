@@ -16,7 +16,7 @@
 13. The system **Must** be able to connect to different databases to display a different book catalog depending on the library/business. 
 14. The system **Could** prioritize the recommendation of the books that have a high or medium amount of sales. 
 15. The system **Must** store books that have already been read by the user in order to prevent recommending them. 
-16. If the person is not logged in, then the system **Must** be able to recommend to guests, books based only on their input. 
+16. If the person is not logged in, then the system **Should** be able to recommend to guests, books based only on their input. 
 17. The system **Won't** let any user have the option to leave reviews about books. 
 18. The system **Won't** support from the web page purchases of books. 
 19. The system **Shouldn't** offer social media integration 
