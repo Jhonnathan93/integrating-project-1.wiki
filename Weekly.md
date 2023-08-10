@@ -4,7 +4,7 @@ No se comenzó el proyecto ya que no hubo clase
 ## Santiago:
 No se realizó trabajo debido que la semana anterior no hubo clase, sin embargo para la semana siguiente tengo planeado revisar los documentos que ha empezado a subir la profesora en interactiva y realizar las tareas que nos dejó en clase.
 ## Jhonnathan:
-No se realizó progreso alguno durante la semana pasada debido a que no tuvimos clase.
+No progress was made during the past week because we didn't have class. 
 # Semana 3
 ## Manuela:
 We've materialized our abstract ideas and hopes for this project into defined concepts. We did an exhaustive analytic process, like evaluating the problem and researching about possible solutions, as well as formulating questions about the importance of our project. We wrote functional requirements for the app, and a Product Vision Board that represents the target public and the distinguishing factor that make the product stand out from other services.
