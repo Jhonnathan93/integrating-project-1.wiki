@@ -1,10 +1,17 @@
 # Semana 2
 ## Manuela:
+No se comenzó el proyecto ya que no hubo clase
 ## Santiago:
 ## Jhonnathan:
 No se realizó progreso alguno durante la semana pasada debido a que no tuvimos clase.
 # Semana 3
 ## Manuela:
+We've materialized our abstract ideas and hopes for this project into defined concepts. We did an exhaustive analytic process, like evaluating the problem and researching about possible solutions, as well as formulating questions about the importance of our project. We wrote functional requirements for the app, and a Product Vision Board that represents the target public and the distinguishing factor that make the product stand out from other services.
+
+So far, it has been difficult to define clearly the solution that is going to be built. There are a lot of ideas with some not being related to one another. We've had to take difficult decisions as to what we will focus our attention on. We had to evaluate our capabilities in order to choose the adequate tools for the execution of the project.
+
+We plan on researching more about the available tools and resources to be able to make a delimited plan. 
+
 ## Santiago:
 ## Jhonnathan:
 All the work carried out from the beginning of the semester up to this point has been oriented towards defining the project. We have been considering potential ways to address the stated issues. Notably, we have established a comprehensive list of requirements that serve both as a blueprint and a framework, delineating the scope of our project.
