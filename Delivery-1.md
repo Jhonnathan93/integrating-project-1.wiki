@@ -36,6 +36,14 @@ The scope outlined aligns with the overarching goals and principles established 
 * FR11: The application Could offer filter options or additional preferences that the user can choose to receive more tailored book recommendations.
 * FR12: The system Could allow the user to enter the books that he already read through photos.
 * FR13: The system Must analyze the user's reading history and preferences to generate personalized book recommendations.
+* FR14: The system Could implement a "Surprise Me" feature, suggesting books outside the user's usual preferences to encourage exploration.
+* FR15: The system Should allow users to mark books as "read later", incorporating these choices into future suggestions.
+* FR16: The system Should provide users with the option to sort and filter recommendations based on genres, release dates, or author.
+* FR17: The system Could suggest books based on real-world events or seasonal themes to enhance relevancy.
+* FR18: The system Must allow users to create and name multiple book playlists.
+* FR19: The system Must enable users to add books to a playlist by searching and selecting from the book database.
+* FR20: The system Must allow users to delete a playlist they've created.
+* FR21: The system Should provide users with the ability to edit the playlist, doing things like removing or sorting the books.
 ## 3.3 Usability requirements
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
