@@ -49,3 +49,10 @@ The scope outlined aligns with the overarching goals and principles established 
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
 ## 3.6 Desing constraints
+* The user interfaces shall be designed to ensure responsiveness across various devices, including desktops, laptops, tablets, and smartphones, providing an optimal user experience on different screen sizes.
+* The system shall integrate with established external book databases, ensuring accurate and up-to-date book information for recommendations and catalog displays.
+* The system shall implement industry-standard security measures, including encryption of user data, secure authentication processes, and protection against common web vulnerabilities 
+* The system design shall accommodate scalability requirements to handle increasing numbers of users and book catalog expansions without compromising performance.
+* The system design shall be based on a specific technology stack (python, html, css, javascript, SQL, etc.) that aligns with the development team's expertise and project goals.
+* The system design shall adhere to the budget and available resources (material and human), ensuring that the development, maintenance, and hosting costs are within the predefined limits.
+* The system design shall comply with copyright and intellectual property regulations when displaying book covers, excerpts, and other copyrighted content.
