@@ -10,6 +10,7 @@ A community of readers weaves together disparate perspectives, reinforcing empat
 
 Through technological innovation and a steadfast commitment to fostering the habit of reading, this project envisions an accessible and compelling platform that not only revives the joy of reading, but also inspires a new era of enlightenment and shared exploration.
 ## 1.2 Scope
+Booknexus is an innovative web-based platform designed to serve as a multifaceted hub for readers, offering a personalized experience. One of its key features is Personalized Book Recommendations, which utilizes users' reading habits, preferences, and history to generate book suggestions. This empowers users to discover new books that align with their individual interests. Furthermore, the platform functions as a comprehensive Book Information Hub, providing users with detailed and extensive information about a wide array of books. Users can access a wealth of details, including author biographies, synopses, genres, and prices. This wealth of information facilitates well-informed book selections. Another noteworthy aspect of the platform is the User-Generated Playlists feature, allowing users to curate and share custom book playlists.
 ## 1.3 Product Overview
 ### 1.3.1 Product Perspective
 ### 1.3.2 Product functions
