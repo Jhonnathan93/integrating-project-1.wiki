@@ -1,8 +1,11 @@
 # 1. Introduction
 ## 1.1 Purpose
 This project has its roots in the recognition of the transformative power of the act of reading. Far beyond being a mere habit, reading has been revealed as a catalyst for human development in various dimensions. Emerging studies have underscored its neurological implications, showing its potential to boost cognitive growth from an early age and fuel intellectual expansion along the journey.
+
 However, the importance of this effort extends beyond the individual level. In essence, this project is a response to the changing landscape of reading in the modern era, where engagement with reading has experienced a decline. In a world inundated with information, it is imperative to foster a revival of the culture of reading. Beyond fostering personal growth, this initiative aspires to foster a dynamic community of readers, intertwining diverse ideas, knowledge, and experiences.
+
 A community of readers weaves together disparate perspectives, reinforcing empathy, broader horizons, and deeper understanding. A reading-immersed society has the potential to be more discerning, informed and cohesive, setting the stage for a more enlightened and interconnected world.
+
 Through technological innovation and a steadfast commitment to fostering the habit of reading, this project envisions an accessible and compelling platform that not only revives the joy of reading, but also inspires a new era of enlightenment and shared exploration.
 ## 1.2 Scope
 ## 1.3 Product Overview
