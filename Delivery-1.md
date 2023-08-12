@@ -35,6 +35,7 @@ The scope outlined aligns with the overarching goals and principles established 
 * FR10: The system Could redirect the user to a page where they can purchase the books.
 * FR11: The application Could offer filter options or additional preferences that the user can choose to receive more tailored book recommendations.
 * FR12: The system Could allow the user to enter the books that he already read through photos.
+* FR13: The system Must analyze the user's reading history and preferences to generate personalized book recommendations.
 ## 3.3 Usability requirements
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
