@@ -56,4 +56,4 @@ The scope outlined aligns with the overarching goals and principles established 
 * The system design shall be based on a specific technology stack (python, html, css, javascript, SQL, etc.) that aligns with the development team's expertise and project goals.
 * The system design shall adhere to the budget and available resources (material and human), ensuring that the development, maintenance, and hosting costs are within the predefined limits.
 * The system design shall comply with copyright and intellectual property regulations when displaying book covers, excerpts, and other copyrighted content.
-* The system should have the ability to execute its processes instantly, guaranteeing that users promptly receive precise and current information.
+* The system shall have the ability to execute its processes instantly, guaranteeing that users promptly receive precise and current information.
