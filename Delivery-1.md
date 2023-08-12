@@ -23,6 +23,18 @@ The scope outlined aligns with the overarching goals and principles established 
 # 3. Specific requirements
 ## 3.1 External interfaces
 ## 3.2 Functions
+* RF01: If the user wants to create an account, the system Must provide the user the ability to create a new account.
+* RF02: If the user has already created an account, the system Must provide the user the ability to log in with an existing account.
+* FR03: The system Must provide the logged-in user the ability to edit their information (such as their name).
+* FR04: The system Must be able to connect to different databases to display a different book catalog depending on the library/business.
+* FR05: The system Must store books that have already been read by the user in order to prevent recommending them.
+* FR06: The system Should prioritize the recommendation of books that have a good rating.
+* FR07: If the person is not logged in, then the system Should be able to recommend to guests, books based only on their input.
+* FR08: If a user wants to share book recommendations, the Book Management Subsystem Could provide the logged-in user the ability to create between 1 and 3 booklists for sharing with others.
+* FR09: The system Must provide any user with the ability to view information about the books, such as the author or synopsis.
+* FR10: The system Could redirect the user to a page where they can purchase the books.
+* FR11: The application Could offer filter options or additional preferences that the user can choose to receive more tailored book recommendations.
+* FR12: The system Could allow the user to enter the books that he already read through photos.
 ## 3.3 Usability requirements
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
