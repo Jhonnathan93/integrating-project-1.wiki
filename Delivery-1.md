@@ -1,3 +1,4 @@
+<h1 align="center">Deliverable 1: Project definition and Software Requirements Specification</h1>
 # 1. Introduction
 ## 1.1 Purpose
 This project has its roots in the recognition of the transformative power of the act of reading. Far beyond being a mere habit, reading has been revealed as a catalyst for human development in various dimensions. Emerging studies have underscored its neurological implications, showing its potential to boost cognitive growth from an early age and fuel intellectual expansion along the journey.
