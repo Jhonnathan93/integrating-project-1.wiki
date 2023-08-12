@@ -44,6 +44,7 @@ The scope outlined aligns with the overarching goals and principles established 
 * FR19: The system Must enable users to add books to a playlist by searching and selecting from the book database.
 * FR20: The system Must allow users to delete a playlist they've created.
 * FR21: The system Should provide users with the ability to edit the playlist, doing things like removing or sorting the books.
+* FR22: The system Could incorporate gamification elements, such as earning badges or rewards for achieving reading milestones.
 ## 3.3 Usability requirements
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
