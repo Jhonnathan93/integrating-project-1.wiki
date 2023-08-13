@@ -84,13 +84,12 @@ Finally, people with certain disabilities might not be able to interact with the
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
 ## 3.6 Design constraints
-* The system shall exclusively utilize Django's Object-Relational Mapping (ORM) capabilities for all database-related tasks. This deliberate choice ensures consistency, maintainability, and efficiency throughout the database management processes. 
-* The system shall adhere to the established Model-View-Template (MVT) structure imparted by Django. This entails clear separation between data models, user interfaces, and presentation logic, ensuring a coherent and modularized development approach.
-* The user interfaces shall be designed to ensure responsiveness across various devices, including desktops, laptops, tablets, and smartphones, providing an optimal user experience on different screen sizes.
-* The system shall integrate with established external book databases, ensuring accurate and up-to-date book information for recommendations and catalog displays.
-* The system shall implement industry-standard security measures, including encryption of user data, secure authentication processes, and protection against common web vulnerabilities 
-* The system design shall accommodate scalability requirements to handle increasing numbers of users and book catalog expansions without compromising performance.
-* The system design shall be based on a specific technology stack (python, html, css, javascript, SQL, etc.) that aligns with the development team's expertise and project goals.
-* The system design shall adhere to the budget and available resources (material and human), ensuring that the development, maintenance, and hosting costs are within the predefined limits.
-* The system design shall comply with copyright and intellectual property regulations when displaying book covers, excerpts, and other copyrighted content.
-* The system shall have the ability to execute its processes instantly, guaranteeing that users promptly receive precise and current information.
+* The system must exclusively utilize Django's Object-Relational Mapping (ORM) capabilities for all database-related tasks. This deliberate choice ensures consistency, maintainability, and efficiency throughout the database management processes. 
+* The system must adhere to the established Model-View-Template (MVT) structure imparted by Django. This entails clear separation between data models, user interfaces, and presentation logic, ensuring a coherent and modularized development approach.
+* The user interfaces must be designed to ensure responsiveness across various devices, including desktops, laptops, tablets, and smartphones, providing an optimal user experience on different screen sizes.
+* The system must implement industry-standard security measures, including encryption of user data, secure authentication processes, and protection against common web vulnerabilities 
+* The system design must accommodate scalability requirements to handle increasing numbers of users and book catalog expansions without compromising performance.
+* The system design must be based on a specific technology stack (python, html, css, javascript, SQL, etc.) that aligns with the development team's expertise and project goals.
+* The system design must adhere to the budget and available resources (material and human), ensuring that the development, maintenance, and hosting costs are within the predefined limits.
+* The system design must comply with copyright and intellectual property regulations when displaying book covers, excerpts, and other copyrighted content.
+* The system must have the ability to execute its processes instantly, guaranteeing that users promptly receive precise and current information.
