@@ -17,6 +17,11 @@ The scope outlined aligns with the overarching goals and principles established 
 ### 1.3.1 Product Perspective
 ### 1.3.2 Product functions
 ### 1.3.3 User characteristics
+This service is targeted to people interested in reading. They could be avid readers, or newcomers to the world of literature, though it may benefit the user to have had a long history or experience with reading, so they can easily determine and select the genres they like, and add previously read books for more suited recommendations. Still, this is not necessary since they will be able to enter the subjects they’re interested in or possibly preferred genres.
+
+This service is also user-friendly to people of all ages, since the website design will be simple and easy to use. However, older users might have a hard time if they’re not tech-savvy for the reason that the process of entering information about their preferences could be long and tedious.
+
+Finally, people with certain disabilities might not be able to interact with the website properly, such as ones with motor skills disabilities, since for better recommendations it’s advised to write a paragraph about what they’re looking for, their interests, and detailed information about their preferences. This can be partially overcomed by choosing their preferred genres and subjects from a menu. Moreover, people with visual impairments won’t be able to use the website at all as it wasn’t designed for that purpose.
 ### 1.3.4 Limitations
 ## 1.4 Definitions
 # 2. References
