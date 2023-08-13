@@ -15,6 +15,14 @@ Booknexus is an web-based platform designed to serve as a multifaceted hub for r
 The scope outlined aligns with the overarching goals and principles established in the Project Definition and Software Requirements Specifications. The functionalities and objectives detailed here reflect the comprehensive vision set forth in previous project documentation, ensuring a unified and cohesive approach to software development.
 ## 1.3 Product Overview
 ### 1.3.1 Product Perspective
+* System interfaces
+* User interfaces
+* Hardware interfaces
+* Software interfaces
+* Communications interfaces
+* Memory
+* operations
+* Site adaptation requirements
 ### 1.3.2 Product functions
 ### 1.3.3 User characteristics
 This service is targeted to people interested in reading. They could be avid readers, or newcomers to the world of literature, though it may benefit the user to have had a long history or experience with reading, so they can easily determine and select the genres they like, and add previously read books for more suited recommendations. Still, this is not necessary since they will be able to enter the subjects they’re interested in or possibly preferred genres.
@@ -23,10 +31,24 @@ This service is also user-friendly to people of all ages, since the website desi
 
 Finally, people with certain disabilities might not be able to interact with the website properly, such as ones with motor skills disabilities, since for better recommendations it’s advised to write a paragraph about what they’re looking for, their interests, and detailed information about their preferences. This can be partially overcomed by choosing their preferred genres and subjects from a menu. Moreover, people with visual impairments won’t be able to use the website at all as it wasn’t designed for that purpose.
 ### 1.3.4 Limitations
+* Regulatory policies
+* Hardware limitations
+* Interfaces to other applications
+* Parallel operation
+* Audit functions
+* Control functions
+* Signal handshake protocols
+* Quality requirements
+* Critically to the application
+* Phyisical/Mental considerations
+
 ## 1.4 Definitions
+
 # 2. References
+
 # 3. Specific requirements
 ## 3.1 External interfaces
+
 ## 3.2 Functions
 * FR01: If the user wants to create an account, the system Must provide the user the ability to create a new account.
 * FR02: If the user has already created an account, the system Must provide the user the ability to log in with an existing account.
