@@ -23,8 +23,8 @@ The scope outlined aligns with the overarching goals and principles established 
 # 3. Specific requirements
 ## 3.1 External interfaces
 ## 3.2 Functions
-* RF01: If the user wants to create an account, the system Must provide the user the ability to create a new account.
-* RF02: If the user has already created an account, the system Must provide the user the ability to log in with an existing account.
+* FR01: If the user wants to create an account, the system Must provide the user the ability to create a new account.
+* FR02: If the user has already created an account, the system Must provide the user the ability to log in with an existing account.
 * FR03: The system Must provide the logged-in user the ability to edit their information (such as their name).
 * FR04: The system Must be able to connect to different databases to display a different book catalog depending on the library/business.
 * FR05: The system Must store books that have already been read by the user in order to prevent recommending them.
