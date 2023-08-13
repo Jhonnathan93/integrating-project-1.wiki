@@ -46,6 +46,14 @@ The scope outlined aligns with the overarching goals and principles established 
 * FR21: The system Should provide users with the ability to edit the playlist, doing things like removing or sorting the books.
 * FR22: The system Could incorporate gamification elements, such as earning badges or rewards for achieving reading milestones.
 ## 3.3 Usability requirements
+* UR01: If a user enters an invalid email during the login process, the application must display a warning indicating the email is incorrect and allow the user to re-enter their email.
+* UR02: The application must display a message inviting the reader to use the Recommendations tool in the webpage main dashboard.
+* UR03: The application must present relevant information about the books being recommended such as their cover, title, author, and synopsis.
+* UR04: The website must be responsive across different devices
+* UR05: The application should display a button or link that redirects the user to the Google books website for each of the recommended books.
+* UR06: The system must support translation of the webpage to English
+* UR07: The application must have an adequate contrast in the color palette used
+* UR08: The application must have a group of only 4 different font sizes, and the smallest one should be at least 16 px.
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
 ## 3.6 Desing constraints
