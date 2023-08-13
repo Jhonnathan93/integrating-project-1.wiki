@@ -61,7 +61,7 @@ Finally, people with certain disabilities might not be able to interact with the
 * FR09: The system Must provide any user with the ability to view information about the books, such as the author or synopsis.
 * FR10: The system Could redirect the user to a page where they can purchase the books.
 * FR11: The application Could offer filter options or additional preferences that the user can choose to receive more tailored book recommendations.
-* FR12: The system Could allow the user to enter the books that he already read through photos.
+* FR12: The system Could allow the user to enter the books that they already read, through photos.
 * FR13: The system Must analyze the user's reading history and preferences to generate personalized book recommendations.
 * FR14: The system Could implement a "Surprise Me" feature, suggesting books outside the user's usual preferences to encourage exploration.
 * FR15: The system Should allow users to mark books as "read later", incorporating these choices into future suggestions.
