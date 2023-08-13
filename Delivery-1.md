@@ -43,6 +43,14 @@ Finally, people with certain disabilities might not be able to interact with the
 * Phyisical/Mental considerations
 
 ## 1.4 Definitions
+* Badge/Milestone: Reward earned by the user after registering a certain amount of books read. These will be displayed in the reader’s profile, in the way of visually appealing symbols that shows their reading achievements.
+* Book: Written material that is not an article, report, or scientific research paper. In the context of this project, the focus is on the type of material found in libraries,  such as fictional stories, romantic stories, and other genres like action, historical, etc. We exclude from our scope materials like newspapers, scientific articles, and scientific reports.
+* Gamification: The act of applying incentives to encourage someone to finalize a task and reach an objective. In the context of this project, we aim to promote the habit of reading through symbols of achievement like badges. We also strive to motivate people to get into the world of literature, by offering them suitable book recommendations accompanied by interesting synopses to capture the user’s attention and lead them to get engaged with the website and thus, motivate them to read more.
+* Library: A collection of books that serves as a source of knowledge, information and entertainment. It can be a physical establishment, or a digital storage of the books.
+* Reader: Individual that engages with literature, specifically books, in order to obtain knowledge, or entertainment.
+* Reading List: List of books created by a reader, usually following a theme or genre that connects every book added in the list. These lists could contain books that all have similarities between them, e.g. romance books, books about WWII, books written in spanish, etc.
+* Recommendation: Personalized suggestion based on the reader’s preferences, reading history, interests and likes, with the purpose of guiding them toward books that align with their tastes and encourage reading engagement.
+* Web Responsive: This refers to the application's design and layout dynamically adjusting to provide an optimal user experience on various screen sizes and formats, such as laptops, tablets, and smartphones.
 
 # 2. References
 
