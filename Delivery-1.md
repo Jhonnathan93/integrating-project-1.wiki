@@ -56,6 +56,7 @@ Finally, people with certain disabilities might not be able to interact with the
 * Reader: Individual that engages with literature, specifically books, in order to obtain knowledge, or entertainment.
 * Reading List: List of books created by a reader, usually following a theme or genre that connects every book added in the list. These lists could contain books that all have similarities between them, e.g. romance books, books about WWII, books written in spanish, etc.
 * Recommendation: Personalized suggestion based on the reader’s preferences, reading history, interests and likes, with the purpose of guiding them toward books that align with their tastes and encourage reading engagement.
+* WCAG: Stands for Web Content Accessibility Guidelines. These are guidelines for making web content more accesible to people with disabilities and users in general.
 * Web Responsive: This refers to the application's design and layout dynamically adjusting to provide an optimal user experience on various screen sizes and formats, such as laptops, tablets, and smartphones.
 
 # 2. References
