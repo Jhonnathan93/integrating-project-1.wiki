@@ -36,12 +36,12 @@ It was hard to find guidelines for the website design. Since the requirements ha
 For next week, we plan on developing the tangible part of the project, that means, the code. We plan on advancing enough to do a nice simple demonstration the day of the presentation.
 ## Santiago Neusa
 
-Last week we started the documentation of the first delivery. My part was 1.3.1, 1.3.2, 1.3.4, 3.1 and 3.4. As I didn't know much about that topics, to accomplish the tasks I investigated on internet and read the IEEE 29148-2011. I started with 1.3.1 and 1.3.4 because they were the largest of all 5.
+Last week we started the documentation of the first delivery. My part was about writing about some aspects of the product, and its limitations. Also, the external interfaces and performance requirements. As I didn't know much about those concepts, to accomplish the tasks I researched on the internet and read the IEEE 29148-2011. I started with the important aspects of the product, since it was one of the most extensive segments of the documentation.
 
-This week I'm finishing all my parts of the first delivery documentation. Also I will help in the construiction of the pitch and presentation we will do on thusrday.
+This week I'm finishing all my assigned tasks of the first delivery documentation. Also, I will help in the construction of the pitch and presentation we will do on thursday.
 
-I do not understand some concepts and differences between 1.3.1 and 1.3.4 so in a meeteing we will have with the professor I will ask some questions. 
+I do not understand some concepts so in a meeting we will hold with the teacher I will ask some questions. 
 
-Anothe problem is that there is not many time to do all the activities, so I ask Manuela Castaño if she could helpme with 1.3.2.
+Another problem I'm facing is that there is not a lot of time to finish all the activities, so I plan on asking my teammate, Manuela Castaño, if she could help me with one of the tasks.
 
 ## Jhonnathan Ocampo
