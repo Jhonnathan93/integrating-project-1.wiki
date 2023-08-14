@@ -30,6 +30,14 @@ Recommendatiosn menu (3 spaces to enter books and authors, menu of optional pref
 * operations
 * Site adaptation requirements
 ### 1.3.2 Product functions
+The following is a list that summarizes the behavior of the product and its outcomes. The product:
+
+- Analyzes the user's reading history and preferences, by asking for previously read books, preferred genres, subjects, and/or authors.
+- Generates personalized book recommendations based on that information.
+- Displays information about the recommended books such as their title, author and synopsis to capture the user’s interest.
+- Allows users to add their favorite books or books that share a theme inside Reading Lists.
+- Allows users to add recommended books to a “Read Later” list, in order to keep track of them.
+- Sends newsletters to every user’s email address for personalized recommendations.
 ### 1.3.3 User characteristics
 This service is targeted to people interested in reading. They could be avid readers, or newcomers to the world of literature, though it may benefit the user to have had a long history or experience with reading, so they can easily determine and select the genres they like, and add previously read books for more suited recommendations. Still, this is not necessary since they will be able to enter the subjects they’re interested in or possibly preferred genres.
 
