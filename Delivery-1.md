@@ -71,7 +71,7 @@ Finally, people with certain disabilities might not be able to interact with the
 * FR05: The system Must store books that have already been read by the user in order to prevent recommending them.
 * FR06: The system Should prioritize the recommendation of books that have a good rating.
 * FR07: If the person is not logged in, then the system Should be able to recommend to guests, books based only on their input.
-* FR08: If a user wants to share book recommendations, the Book Management Subsystem Could provide the logged-in user the ability to create between 1 and 3 booklists for sharing with others.
+* FR08: If a user wants to share book recommendations, the Book Management Subsystem Could provide the logged-in user the ability to create between 1 and 3 reading-list for sharing with others.
 * FR09: The system Must provide any user with the ability to view information about the books, such as the author or synopsis.
 * FR10: The system Could redirect the user to a page where they can purchase the books.
 * FR11: The application Could offer filter options or additional preferences that the user can choose to receive more tailored book recommendations.
@@ -111,3 +111,4 @@ Finally, people with certain disabilities might not be able to interact with the
 * The system design must adhere to the budget and available resources (material and human), ensuring that the development, maintenance, and hosting costs are within the predefined limits.
 * The system design must comply with copyright and intellectual property regulations when displaying book covers, excerpts, and other copyrighted content.
 * The system must have the ability to execute its processes in less than 10 seconds, guaranteeing that users promptly receive precise and current information.
+* The user must be able to add up to 15 books per reading-list
