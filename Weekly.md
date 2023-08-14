@@ -1,24 +1,24 @@
-# Semana 2
-## Manuela:
+# Week 2
+## Manuela Castaño
 The project was not started since there was no class last week.
-## Santiago:
+## Santiago Neusa
 There was no work done since there was no class last week. Yet, for next week I plan on reading the documents that the teacher uploaded to interactiva virtual and do the homework that she assigned during class.
-## Jhonnathan:
+## Jhonnathan Ocampo
 No progress was made during the past week because we didn't have class. 
-# Semana 3
-## Manuela:
+# Week 3
+## Manuela Castaño
 We've materialized our abstract ideas and hopes for this project into defined concepts. We did an exhaustive analytic process, like evaluating the problem and researching about possible solutions, as well as formulating questions about the importance of our project. We wrote functional requirements for the app, and a Product Vision Board that represents the target public and the distinguishing factor that make the product stand out from other services.
 
 So far, it has been difficult to define clearly the solution that is going to be built. There are a lot of ideas with some not being related to one another. We've had to take difficult decisions as to what we will focus our attention on. We had to evaluate our capabilities in order to choose the adequate tools for the execution of the project.
 
 We plan on researching more about the available tools and resources to be able to make a delimited plan. 
 
-## Santiago:
+## Santiago Neusa
 Last week I started looking at the slides the professor uploaded to interactiva virtual. I wrote some key ideas about the deliveries and how the sprints are going to be.
 This week I want to keep investigating about the metodology of the class and what we are doing for this sprint. The professor gave us some tasks and I have doubts about the activities.
 I told the teacher assistant I have some issues so we're going to have a meeting. I will keep reading the slides and searching information on the internet because one of the tasks was looking for why our product solves a problem, which solutions are related of our problem, etc.
 
-## Jhonnathan:
+## Jhonnathan Ocampo
 All the work carried out from the beginning of the semester up to this point has been oriented towards defining the project. We have been considering potential ways to address the stated issues. Notably, we have established a comprehensive list of requirements that serve both as a blueprint and a framework, delineating the scope of our project.
 
 Furthermore, we have substantiated our project by not only highlighting why we believe our proposed solution is vital, but we have also reinforced our reasoning with compelling evidence that reinforces the imperative to undertake this project and how it affects users (readers). Our rationale incorporates a spectrum of perspectives, giving it depth and credibility.
@@ -26,5 +26,15 @@ Furthermore, we have substantiated our project by not only highlighting why we b
 Additionally, we've done a Product Vision Board. This board not only encapsulates our internal product vision but also proactively integrates the perspective of potential clients. It serves as a collaborative, dynamic, and evolving reference point that empowers us to maintain focus and align our efforts with the needs and expectations of our target audience.
 
 This week, we are going to conclude the development of deliverable 1: Project Definition and Software Requirements Specifications. To achieve this, we will leverage the work already laid during the requirement definition phase and follow the trajectory outlined in our visioning process. Our goal is to synthesize idea of the project into a compelling Elevator Pitch, designed to captivate and engage our audience.
-# Semana 4
-## Manuela:
+
+# Week 4
+## Manuela Castaño
+## Santiago Neusa
+what did i do last week?
+Last week we started the documentation of the first delivery. My part was 1.3.1, 1.3.2, 1.3.4, 3.1 and 3.4. As I didn't know much about that topics, to accomplish the tasks I investigated on internet and read the IEEE 29148-2011. I started with 1.3.1 and 1.3.4 because they were the largest of all 5.
+what are you going to do this week?
+This week I'm finishing all my parts of the first delivery documentation. Also I will help in the construiction of the pitch and presentation we will do on thusrday.
+are there any obstacles in the way?
+I do not understand some concepts and differences between 1.3.1 and 1.3.4 so in a meeteing we will have with the professor I will ask some questions. 
+Anothe problem is that there is not many time to do all the activities, so I ask Manuela Castaño if she could helpme with 1.3.2.
+## Jhonnathan Ocampo
