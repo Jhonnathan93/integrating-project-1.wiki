@@ -16,7 +16,13 @@ The scope aligns with the overarching goals and principles established in the Pr
 ## 1.3 Product Overview
 ### 1.3.1 Product Perspective
 * System interfaces
+ChatGPt API
+Google Books API
+Google Lens API
 * User interfaces
+Home (shows Reading lists and read books)
+User profile (shows the user's info and allow edit)
+Recommendatiosn menu (3 spaces to enter books and authors, menu of optional prefferences)
 * Hardware interfaces
 * Software interfaces
 * Communications interfaces
