@@ -97,13 +97,11 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
-* LDR01: The database must be able to ensure unique and valid email addresses for every user registered.
-* LDR02: The database must store the reader’s preferred genres, subjects, authors, and previously read books.
-* LDR03: The database must store the reader’s name, password, gender, and date of birth.
-* LDR04: The database must store the name, description, creator, and books associated for every reading list.
-* LDR05: The database must store the books that the user has marked as “Read Later” for future recommendations.
-* LDR06: The database must ensure validity and consistency of the data obtained from the user's information.
-* LDR07: The database must store the books that the user has previously read.
+* LDR01: The system must be able to ensure unique and valid email addresses for every user registered.
+* LDR02: The system must store the reader’s preferred genres, subjects, authors, and previously read books. (These will be in the format of string data type).
+* LDR03: The system must store the reader’s name, password, gender, and date of birth. (In the format of string, int, boolean, and date, respectively).
+* LDR04: The system must store the ID of each of the books associated with a reading list, given in a string format. This will allow to display information related to each book in the list, like title, author, and synopsis.
+* LDR05: The system must store the ID of each of the books associated with the “Read Later” list, given in a string format. This will allow to display information related to each book in the list, like title, and author.
 ## 3.6 Design constraints
 * The system must exclusively utilize Django's Object-Relational Mapping (ORM) capabilities for all database-related tasks. This deliberate choice ensures consistency, maintainability, and efficiency throughout the database management processes. 
 * The system must adhere to the established Model-View-Template (MVT) structure imparted by Django. This entails clear separation between data models, user interfaces, and presentation logic, ensuring a coherent and modularized development approach.
