@@ -81,7 +81,7 @@ Finally, people with certain disabilities might not be able to interact with the
 * FR15: The system Should allow users to mark books as "read later", incorporating these choices into future suggestions.
 * FR16: The system Should provide users with the option to sort and filter recommendations based on genres, release dates, or author.
 * FR17: The system Must allow users to create and name multiple book Reading-list.
-* FR18: The system Must enable users to add books to a Reading-list by searching and selecting from the book database.
+* FR18: The system Must enable users to add books to a Reading-list by searching and selecting from the book selection.
 * FR19: The system Must allow users to delete a Reading-list they've created.
 * FR20: The system Should provide users with the ability to edit the Reading-list, doing things like removing or sorting the books.
 ## 3.3 Usability requirements
