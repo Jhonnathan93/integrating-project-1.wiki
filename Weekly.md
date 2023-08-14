@@ -30,11 +30,13 @@ This week, we are going to conclude the development of deliverable 1: Project De
 # Week 4
 ## Manuela Castaño
 ## Santiago Neusa
-what did i do last week?
+
 Last week we started the documentation of the first delivery. My part was 1.3.1, 1.3.2, 1.3.4, 3.1 and 3.4. As I didn't know much about that topics, to accomplish the tasks I investigated on internet and read the IEEE 29148-2011. I started with 1.3.1 and 1.3.4 because they were the largest of all 5.
-what are you going to do this week?
+
 This week I'm finishing all my parts of the first delivery documentation. Also I will help in the construiction of the pitch and presentation we will do on thusrday.
-are there any obstacles in the way?
+
 I do not understand some concepts and differences between 1.3.1 and 1.3.4 so in a meeteing we will have with the professor I will ask some questions. 
+
 Anothe problem is that there is not many time to do all the activities, so I ask Manuela Castaño if she could helpme with 1.3.2.
+
 ## Jhonnathan Ocampo
