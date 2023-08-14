@@ -80,12 +80,11 @@ Finally, people with certain disabilities might not be able to interact with the
 * FR14: The system Could implement a "Surprise Me" feature, suggesting books outside the user's usual preferences to encourage exploration.
 * FR15: The system Should allow users to mark books as "read later", incorporating these choices into future suggestions.
 * FR16: The system Should provide users with the option to sort and filter recommendations based on genres, release dates, or author.
-* FR17: The system Could suggest books based on real-world events or seasonal themes to enhance relevancy.
-* FR18: The system Must allow users to create and name multiple book Reading-list.
-* FR19: The system Must enable users to add books to a Reading-list by searching and selecting from the book database.
-* FR20: The system Must allow users to delete a Reading-list they've created.
-* FR21: The system Should provide users with the ability to edit the Reading-list, doing things like removing or sorting the books.
-* FR22: The system Could incorporate gamification elements, such as earning badges or rewards for achieving reading milestones.
+* FR17: The system Must allow users to create and name multiple book Reading-list.
+* FR18: The system Must enable users to add books to a Reading-list by searching and selecting from the book database.
+* FR19: The system Must allow users to delete a Reading-list they've created.
+* FR20: The system Should provide users with the ability to edit the Reading-list, doing things like removing or sorting the books.
+* FR21: The system Could incorporate gamification elements, such as earning badges or rewards for achieving reading milestones.
 ## 3.3 Usability requirements
 * UR01: If a user enters an invalid email during the login process, the application must display a warning indicating the email is incorrect and allow the user to re-enter their email.
 * UR02: The application must display a message inviting the reader to use the Recommendations tool in the webpage main dashboard.
@@ -112,4 +111,4 @@ Finally, people with certain disabilities might not be able to interact with the
 * The system design must be based on a specific technology stack (python, html, css, javascript, SQL, etc.) that aligns with the development team's expertise and project goals.
 * The system design must adhere to the budget and available resources (material and human), ensuring that the development, maintenance, and hosting costs are within the predefined limits.
 * The system design must comply with copyright and intellectual property regulations when displaying book covers, excerpts, and other copyrighted content.
-* The system must have the ability to execute its processes instantly, guaranteeing that users promptly receive precise and current information.
+* The system must have the ability to execute its processes in less than 10 seconds, guaranteeing that users promptly receive precise and current information.
