@@ -29,6 +29,7 @@ This week, we are going to conclude the development of deliverable 1: Project De
 
 # Week 4
 ## Manuela Castaño
+During this week, our team focused on the documentation and writing of the academic paper related to the project. We read all the official documents, some examples, did research on the internet and started writing about all the aspects of the project.
 ## Santiago Neusa
 
 Last week we started the documentation of the first delivery. My part was 1.3.1, 1.3.2, 1.3.4, 3.1 and 3.4. As I didn't know much about that topics, to accomplish the tasks I investigated on internet and read the IEEE 29148-2011. I started with 1.3.1 and 1.3.4 because they were the largest of all 5.
