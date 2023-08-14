@@ -87,12 +87,13 @@ Finally, people with certain disabilities might not be able to interact with the
 * FR20: The system Should provide users with the ability to edit the Reading-list, doing things like removing or sorting the books.
 ## 3.3 Usability requirements
 * UR01: If a user enters an invalid email during the login process, the application must display a warning indicating the email is incorrect and allow the user to re-enter their email.
-* UR02: The application must display a message inviting the reader to use the Recommendations tool in the webpage main dashboard.
-* UR03: The application must present relevant information about the books being recommended such as their cover, title, author, and synopsis.
-* UR04: The application must have a selection of only 4 different font sizes, and the smallest one should be at least 16 px.
-* UR05: The application should display a button or link that redirects the user to the Google books website for each of the recommended books.
-* UR06: The system must support translation of the webpage to English.
-* UR07: The application must use a color palette that has adequate contrast.
+* UR02: The application must display a message inviting the reader to use the Recommendations tool in the webpage main dashboard. 
+* UR03: The application must present relevant information about the books being recommended. That is, their cover, title, author, and synopsis in order to attract the reader’s interest.
+* UR04: The website must be responsive across different devices (laptop, desktop, smartphones, tablets).
+* UR05: The application must display a button with a hyperlink that redirects the user to the Google books website for each of the recommended books, according to the 2.4.4 criterion for Link Purpose of the WCAG 2.0.
+* UR06: The application’s design must follow the 1.4.3 criterion for Minimum contrast of the WCAG 2.0, with a contrast ratio of at least 4.5:1, as a means to be accesible to users with 20/40 vision, which are generally people with low vision and elders.
+* UR07: The application must have a group of only 4 different font sizes, and the smallest one should be at least 16 px.
+
 
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
