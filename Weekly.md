@@ -26,3 +26,5 @@ Furthermore, we have substantiated our project by not only highlighting why we b
 Additionally, we've done a Product Vision Board. This board not only encapsulates our internal product vision but also proactively integrates the perspective of potential clients. It serves as a collaborative, dynamic, and evolving reference point that empowers us to maintain focus and align our efforts with the needs and expectations of our target audience.
 
 This week, we are going to conclude the development of deliverable 1: Project Definition and Software Requirements Specifications. To achieve this, we will leverage the work already laid during the requirement definition phase and follow the trajectory outlined in our visioning process. Our goal is to synthesize idea of the project into a compelling Elevator Pitch, designed to captivate and engage our audience.
+# Semana 4
+## Manuela:
