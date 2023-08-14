@@ -10,7 +10,7 @@ A community of readers weaves together disparate perspectives, reinforcing empat
 
 Through technological innovation and a steadfast commitment to encouraging the habit of reading, this project envisions an accessible and compelling platform that not only revives the joy of reading, but also inspires a new era of enlightenment and shared exploration.
 ## 1.2 Scope
-Booknexus is an web-based platform designed to serve as a multifaceted hub for readers, offering a personalized experience. One of its key features is Personalized Book Recommendations, which utilizes users' reading habits, preferences, and history to generate book suggestions. This empowers users to discover new books that align with their individual interests. Furthermore, the platform functions as a comprehensive Book Information Hub, providing users with detailed and extensive information about a wide array of books. Users can access a wealth of details, including author biographies, synopses, genres, and prices. This wealth of information facilitates well-informed book selections. Another noteworthy aspect of the platform is the User-Generated Playlists feature, allowing users to curate and share custom book playlists.
+Booknexus is an web-based platform designed to serve as a multifaceted hub for readers, offering a personalized experience. One of its key features is Personalized Book Recommendations, which utilizes users' reading habits, preferences, and history to generate book suggestions. This empowers users to discover new books that align with their individual interests. Furthermore, the platform functions as a comprehensive Book Information Hub, providing users with detailed and extensive information about a wide array of books. Users can access a wealth of details, including author biographies, synopses, genres, and prices. This wealth of information facilitates well-informed book selections. Another noteworthy aspect of the platform is the User-Generated Reading-list feature, allowing users to curate and share custom book Reading-list.
 
 The scope aligns with the overarching goals and principles established in the Project Definition and Software Requirements Specifications. The functionalities and objectives detailed here reflect the comprehensive vision set forth in previous project documentation, ensuring a unified and cohesive approach to software development.
 ## 1.3 Product Overview
@@ -81,10 +81,10 @@ Finally, people with certain disabilities might not be able to interact with the
 * FR15: The system Should allow users to mark books as "read later", incorporating these choices into future suggestions.
 * FR16: The system Should provide users with the option to sort and filter recommendations based on genres, release dates, or author.
 * FR17: The system Could suggest books based on real-world events or seasonal themes to enhance relevancy.
-* FR18: The system Must allow users to create and name multiple book playlists.
-* FR19: The system Must enable users to add books to a playlist by searching and selecting from the book database.
-* FR20: The system Must allow users to delete a playlist they've created.
-* FR21: The system Should provide users with the ability to edit the playlist, doing things like removing or sorting the books.
+* FR18: The system Must allow users to create and name multiple book Reading-list.
+* FR19: The system Must enable users to add books to a Reading-list by searching and selecting from the book database.
+* FR20: The system Must allow users to delete a Reading-list they've created.
+* FR21: The system Should provide users with the ability to edit the Reading-list, doing things like removing or sorting the books.
 * FR22: The system Could incorporate gamification elements, such as earning badges or rewards for achieving reading milestones.
 ## 3.3 Usability requirements
 * UR01: If a user enters an invalid email during the login process, the application must display a warning indicating the email is incorrect and allow the user to re-enter their email.
