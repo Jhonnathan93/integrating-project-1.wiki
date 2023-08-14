@@ -97,7 +97,7 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 
 ## 3.4 Performance requirements
 ## 3.5 Logical database requirements
-* LDR01: The system must be able to ensure unique and valid email addresses for every user registered.
+* LDR01: The system must be able to ensure unique email addresses for every user registered.
 * LDR02: The system must store the reader’s preferred genres, subjects, authors, and previously read books. (These will be in the format of string data type).
 * LDR03: The system must store the reader’s name, password, gender, and date of birth. (In the format of string, int, boolean, and date, respectively).
 * LDR04: The system must store the ID of each of the books associated with a reading list, given in a string format. This will allow to display information related to each book in the list, like title, author, and synopsis.
