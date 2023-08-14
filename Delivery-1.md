@@ -67,7 +67,7 @@ Finally, people with certain disabilities might not be able to interact with the
 * FR01: If the user wants to create an account, the system Must provide the user the ability to create a new account.
 * FR02: If the user has already created an account, the system Must provide the user the ability to log in with an existing account.
 * FR03: The system Must provide the logged-in user the ability to edit their information (such as their name).
-* FR04: The system Must be able to connect to different databases to display a different book catalog depending on the library/business.
+* FR04: The system Could incorporate gamification elements, such as earning badges or rewards for achieving reading milestones.
 * FR05: The system Must store books that have already been read by the user in order to prevent recommending them.
 * FR06: The system Should prioritize the recommendation of books that have a good rating.
 * FR07: If the person is not logged in, then the system Should be able to recommend to guests, books based only on their input.
@@ -84,7 +84,6 @@ Finally, people with certain disabilities might not be able to interact with the
 * FR18: The system Must enable users to add books to a Reading-list by searching and selecting from the book database.
 * FR19: The system Must allow users to delete a Reading-list they've created.
 * FR20: The system Should provide users with the ability to edit the Reading-list, doing things like removing or sorting the books.
-* FR21: The system Could incorporate gamification elements, such as earning badges or rewards for achieving reading milestones.
 ## 3.3 Usability requirements
 * UR01: If a user enters an invalid email during the login process, the application must display a warning indicating the email is incorrect and allow the user to re-enter their email.
 * UR02: The application must display a message inviting the reader to use the Recommendations tool in the webpage main dashboard.
