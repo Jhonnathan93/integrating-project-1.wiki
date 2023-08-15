@@ -116,7 +116,7 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 * The user interfaces must be designed to ensure responsiveness across various devices, including desktops, laptops, tablets, and smartphones, providing an optimal user experience on different screen sizes.
 * The system must implement industry-standard security measures, including encryption of user data, secure authentication processes, and protection against common web vulnerabilities 
 * The system design must accommodate scalability requirements to handle increasing numbers of users and book catalog expansions without compromising performance.
-* The system design must be based on a specific technology stack (python, html, css, javascript, SQL, etc.) that aligns with the development team's expertise and project goals.
+* The system design must be based on a specific technology stack (e.g., Python, HTML, CSS, JavaScript, SQL) that aligns with the development team's expertise and project goals. This choice should enable seamless integration, efficient development, and effective maintenance.
 * The system design must adhere to the budget and available resources (material and human), ensuring that the development, maintenance, and hosting costs are within the predefined limits.
 * The system design must comply with copyright and intellectual property regulations when displaying book covers, excerpts, and other copyrighted content.
 * The system must have the ability to execute its processes in less than 10 seconds, guaranteeing that users promptly receive precise and current information.
