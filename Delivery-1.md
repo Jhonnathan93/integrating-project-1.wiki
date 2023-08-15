@@ -121,3 +121,6 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 * The system design must comply with copyright and intellectual property regulations when displaying book covers, excerpts, and other copyrighted content.
 * The system must have the ability to execute its processes in less than 10 seconds, guaranteeing that users promptly receive precise and current information.
 * The user must be able to add up to 15 books per reading-list
+* The system must implement a consistent navigation menu or interface across all pages, this include maintaining a consistent design language, including color schemes, typography, and visual elements, to create a cohesive appearance.
+* The users must be able to easily return to the homepage from any page on the website, achieved through a prominent logo or a "Home" link in the navigation menu.
+* The system must provide a way for users to deliver feedback, report issues, or contact support.
