@@ -91,8 +91,8 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 * FR16: The system Should provide users with the option to sort and filter recommendations based on genres, release dates, or author.
 * FR17: The system Must allow users to create and name multiple book Reading-list.
 * FR18: The system Must enable users to add books to a Reading-list by searching and selecting from the book selection.
-* FR19: The system Must allow users to delete a Reading-list they've created.
-* FR20: The system Should provide users with the ability to edit the Reading-list, doing things like removing or sorting the books.
+* FR19: Users must be able to manage their reading listS. This includes the capability to delete any reading list they have created and to edit the content of the reading lists.
+* FR20: The system should enable users to search for books and add them to a reading list by selecting the desired books from the search results.
 ## 3.3 Usability requirements
 * UR01: If a user enters an invalid email during the login process, the application must display a warning indicating the email is incorrect and allow the user to re-enter their email.
 * UR02: The application must display a message inviting the reader to use the Recommendations tool in the webpage main dashboard. 
