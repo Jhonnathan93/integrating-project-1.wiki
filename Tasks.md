@@ -12,9 +12,9 @@
 10. The system **Could** redirect the user to a page where they can purchase the books.
 11. The application **Could** offer filter options or additional preferences that the user can choose to receive more tailored book recommendations.
 12. The system **Could** allow the user to enter the books that he already read through photos.The system **Could** send personalized book newsletters to the user's email based on their preferences.
-13. The system **Could** prioritize the recommendation of the books that have a high or medium amount of sales.
-14. The system **Could** be web responsive.
-15. The system **Should** prioritize the recommendation of books that have a good rating.
+13. The system **Could** be web responsive.
+14. The system **Could** prioritize the recommendation of books that have a good rating.
+15. The system **Should** prioritize the recommendation of the books that have a high or medium amount of sales.
 16. When the user wants to submit specific books to get recommendations, the system **Won't** receive input from the user that is in audio format.
 17. The system **Won't** analyze books that are not written in either Spanish or English.
 18. The system **Won't** let any user have the option to leave reviews about books.
