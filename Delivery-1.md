@@ -118,16 +118,32 @@ ZeroBounce API is present in the following requirements:
 UR01: If a user enters an invalid email during the login process, the application must display a warning indicating the email is incorrect and allow the user to re-enter their email.
 
 
-* User interfaces
-Home (shows Reading lists and read books)
-User profile (shows the user's info and allow edit)
-Recommendatiosn menu (3 spaces to enter books and authors, menu of optional prefferences)
-* Hardware interfaces
-* Software interfaces
-* Communications interfaces
-* Memory
-* operations
-* Site adaptation requirements
+#### 1.3.1.2 User interfaces
+* First Interface: Home Page
+
+
+This interface is shown to the user inicialy. It has the buttons for signing and login, but also the 3 spaces to copy the books the algorithm will use to make recommendations, and a menu to select genres, text format and amount of pages the user preffers.
+
+* Second Interface: Books Recommendations
+
+
+When the user types in the Home page all the required information and press the submit button, is taken to the recommendations interface. There are the books and of each one the user can see its cover, title and description.  
+
+* Third Interface: User’s Profile
+
+
+If the user press the signing/login button is taken to the user’s profile interface. There the user can see its username, profile picture, read later list, reading lists and recent books.
+
+
+
+#### 1.3.1.3 Hardware interfaces
+#### 1.3.1.4 Software interfaces
+#### 1.3.1.5 Communications interfaces
+#### 1.3.1.6 Memory
+#### 1.3.1.7 operations
+#### 1.3.1.8 Site adaptation requirements
+
+
 ### 1.3.2 Product functions
 The following is a list that summarizes the behavior of the product and its outcomes. The product:
 
