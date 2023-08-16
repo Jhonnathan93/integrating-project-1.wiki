@@ -20,3 +20,5 @@
 18. The system **Won't** let any user have the option to leave reviews about books.
 19. The system **Won't** support from the web page purchases of books.
 20. The system **Won't** offer social media integration.
+# Domain model
+![Domain model](https://github.com/jhothinnan/Images/blob/main/Dominio.png?raw=true)
