@@ -13,12 +13,111 @@ Through technological innovation and a steadfast commitment to encouraging the h
 Booknexus is an web-based platform designed to serve as a multifaceted hub for readers, offering a personalized experience. One of its key features is Personalized Book Recommendations, which utilizes users' reading habits, preferences, and history to generate book suggestions. This empowers users to discover new books that align with their individual interests. Furthermore, the platform functions as a comprehensive Book Information Hub, providing users with detailed and extensive information about a wide array of books. Users can access a wealth of details, including author biographies, synopses, genres, and prices. This wealth of information facilitates well-informed book selections. Another noteworthy aspect of the platform is the User-Generated Reading-list feature, allowing users to curate and share custom book Reading-list.
 
 The scope aligns with the overarching goals and principles established in the Project Definition and Software Requirements Specifications. The functionalities and objectives detailed here reflect the comprehensive vision set forth in previous project documentation, ensuring a unified and cohesive approach to software development.
+
 ## 1.3 Product Overview
 ### 1.3.1 Product Perspective
-* System interfaces
-ChatGPt API
-Google Books API
-Google Lens API
+#### 1.3.1.1 System interfaces
+
+* ChatGPT API
+
+ChatGPT is a powerful tool for process human language developed by OpenAI. It is based on GPT (Generative Pre-trained Transformer) model and as it was trained with a huge aomunt of information based on the internet it has a lot of knowledge in uncountable topics like books, history, libraries and more. BookNexus connects through an API (application programming interface) to integrate features of  ChatGPT easily such as natural language undesrtanding, text understangins and chatbot captabilities.
+
+
+Ref: https://levelup.gitconnected.com/exploring-the-capabilities-of-the-chatgpt-api-a-beginners-guide-e9089d49961f
+
+
+ChatGPT API is present in the following requirements:
+
+
+FR05: The system Must store books that have already been read by the user in order to prevent recommending them.
+
+
+FR07: If the person is not logged in, then the system Should be able to recommend to guests, books based only on their input.
+
+
+FR11: The application Could offer filter options or additional preferences that the user can choose to receive more tailored book recommendations.
+
+
+FR13: The system Must analyze the user's reading history and preferences to generate personalized book recommendations.
+
+
+FR14: The system Could implement a "Surprise Me" feature, suggesting books outside the user's usual preferences to encourage exploration.
+
+
+* Google Books API
+
+
+Google Books is an effor to collect all the book’s information around the world. Their services gather data like book’s name, authors, ISBN, description, genre, buy link, etc. BookNexus connects to the Google Books API to request book information. Google Books acts as the BookNexus database and through the API the data is transferred.
+
+
+Ref: https://developers.google.com/books/docs/overview
+
+
+Google Books API is present in the following requirments:
+
+
+FR06: The system Should prioritize the recommendation of books that have a good rating.
+
+
+FR09: The system Must provide any user with the ability to view information about the books, such as the author or synopsis.
+
+
+FR10: The system Could redirect the user to a page where they can purchase the books.
+
+
+FR14: The system Could implement a "Surprise Me" feature, suggesting books outside the user's usual preferences to encourage exploration.
+
+
+FR20: The system should enable users to search for books and add them to a reading list by selecting the desired books from the search results.
+
+
+* Cloud Vision API
+
+Cloud Vision is a cloud-based service from Google that allows analyze images and extract information i.e. objects in the image (people, pets, buildings, etc.) and text. BookNexus connect to Cloud Vision throug its API to process the cover the user upload in the app as input.
+
+
+Ref: https://www.cloudskillsboost.google/focuses/1841?parent=catalog
+
+
+Cloud Vision API is present in the following requirements:
+
+
+FR12: The system Could allow the user to enter the books that they already read, through photos.
+
+* SMTP and SSL
+
+SMTP is the abbreviation of Simple Mail Transfer Protocol, a standart communication protocol used by mail servers to send and receive mails. On the other hand SSL is the abbreviation of Secure Socket Layer, and encryption internet security protocol that encrypts data sent between a two servers or a website and a browser. 
+
+
+BookNexus uses SMTP to send the newsletters to all its users and encrypt the data with SLL.
+
+
+SMTP Ref: https://sendgrid.com/blog/what-is-an-smtp-server/
+
+
+SSL Ref: https://www.cloudflare.com/learning/ssl/what-is-ssl/
+
+
+SMTP and SSL are present in the following requirements:
+
+
+FR14: The system Could implement a "Surprise Me" feature, suggesting books outside the user's usual preferences to encourage exploration.
+
+
+* ZeroBounce API
+
+ZeroBounce is an AI powered email validation service. BookNexus uses its API to validate the email of a user enters while signing.
+
+
+Ref: https://blog.apilayer.com/mailboxlayer-vs-zerobounce-all-you-need-to-know-to-make-up-your-mind/
+
+
+ZeroBounce API is present in the following requirements:
+
+
+UR01: If a user enters an invalid email during the login process, the application must display a warning indicating the email is incorrect and allow the user to re-enter their email.
+
+
 * User interfaces
 Home (shows Reading lists and read books)
 User profile (shows the user's info and allow edit)
