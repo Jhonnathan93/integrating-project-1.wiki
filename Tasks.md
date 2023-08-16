@@ -1,5 +1,5 @@
 # Product vision board
-[Product vision link](https://jamboard.google.com/d/1XAW-6JrG5sramTVAZOAdwJkBrh905LNeZVO13DNMS9M/edit?usp=sharing)
+![Product vision board](https://www.canva.com/design/DAFrqNCmnsU/Gy2DCSas7Q2SCUlKinwBuQ/view?utm_content=DAFrqNCmnsU&utm_campaign=designshare&utm_medium=link&utm_source=viewer)
 # Requirements
 1. If the user wants to create an account, the system **Must** provide the user the ability to create a new account.
 2. If the user has already created an account, the system **Must** provide the user the ability to log in with an existing account.
