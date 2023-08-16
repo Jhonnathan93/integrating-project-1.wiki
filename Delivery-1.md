@@ -88,8 +88,8 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 * FR13: The system Must analyze the user's reading history and preferences to generate personalized book recommendations.
 * FR14: The system Could implement a "Surprise Me" feature, suggesting books outside the user's usual preferences to encourage exploration.
 * FR15: The system Should allow users to mark books as "read later", incorporating these choices into future suggestions.
-* FR16: The system Should provide users with the option to sort and filter recommendations based on genres, release dates, or author.
-* FR17: The system Must allow users to create and name multiple book Reading-list.
+* FR16: The system Must offer a comprehensive help and support section, including FAQs and user guides.
+* FR17: The system Should allow users to view other readers reading lists.
 * FR18: The system must automatically refresh the book catalog used for generating recommendations in order to integrate new book data into the catalog.
 * FR19: Users must be able to manage their reading listS. This includes the capability to delete any reading list they have created and to edit the content of the reading lists.
 * FR20: The system should enable users to search for books and add them to a reading list by selecting the desired books from the search results.
