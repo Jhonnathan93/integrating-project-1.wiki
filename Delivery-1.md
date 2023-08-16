@@ -160,16 +160,16 @@ This service strives to use a website design that is simple and easy to navigate
 
 Furthermore, people with other disabilities or low expertise with technology, might not be able to interact fully with the service. For example, people with motor skill disabilities, might encounter problems if they try to navigate only with their keyboard, even though there are some alternatives available for them like menus from where they can select certain options. Finally, elder people that are not tech-savvy could have a hard time since the process of submitting information about their preferences could be long and tedious.
 ### 1.3.4 Limitations
-* Regulatory policies
-* Hardware limitations
-* Interfaces to other applications
-* Parallel operation
-* Audit functions
-* Control functions
-* Signal handshake protocols
-* Quality requirements
-* Critically to the application
-* Phyisical/Mental considerations
+#### 1.3.4.1 Regulatory policies
+#### 1.3.4.2 Hardware limitations
+#### 1.3.4.3 Interfaces to other applications
+#### 1.3.4.4 Parallel operation
+#### 1.3.4.5 Audit functions
+#### 1.3.4.5 Control functions
+#### 1.3.4.6 Signal handshake protocols
+#### 1.3.4.7 Quality requirements
+#### 1.3.4.8 Critically to the application
+#### 1.3.4.9 Phyisical/Mental considerations
 
 ## 1.4 Definitions
 * Badge/Milestone: Reward earned by the user after registering a certain amount of books read. These will be displayed in the reader’s profile, in the way of visually appealing symbols that shows their reading achievements.
@@ -186,6 +186,7 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 
 # 3. Specific requirements
 ## 3.1 External interfaces
+### 3.1.1 
 
 ## 3.2 Functions
 * FR01: If the user wants to create an account, the system Must provide the user the ability to create a new account.
@@ -219,6 +220,8 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 
 
 ## 3.4 Performance requirements
+
+
 ## 3.5 Logical database requirements
 * LDR01: The system must be able to ensure unique email addresses for every user registered.
 * LDR02: The system must store the reader’s preferred genres, subjects, authors, and previously read books. (These will be in the format of string data type).
