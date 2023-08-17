@@ -1,5 +1,6 @@
 # Django group activity
 ![code for models](https://user-images.githubusercontent.com/140737841/261196911-0e8d6679-e35d-4be4-a8c7-a3dab7efbcdd.png)
+![admin](https://user-images.githubusercontent.com/140737841/261197188-f22a7c1e-ff87-4d06-9a35-7957313d56c0.png)
 
 # Product vision board
 ![Product vision board](https://github.com/jhothinnan/Images/blob/main/Purple%20Minimalist%20Product%20Vision%20Board%20Brainstorm.png?raw=true)
