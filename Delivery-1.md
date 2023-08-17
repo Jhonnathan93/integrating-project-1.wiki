@@ -272,15 +272,17 @@ This service strives to use a website design that is simple and easy to navigate
 Furthermore, people with other disabilities or low expertise with technology, might not be able to interact fully with the service. For example, people with motor skill disabilities, might encounter problems if they try to navigate only with their keyboard, even though there are some alternatives available for them like menus from where they can select certain options. Finally, elder people that are not tech-savvy could have a hard time since the process of submitting information about their preferences could be long and tedious.
 ### 1.3.4 Limitations
 #### 1.3.4.1 Regulatory policies
+Policies regarding the collection of personal information, email communication, and image capture when user-permitted.
 #### 1.3.4.2 Hardware limitations
+Stable internet connection, functional file explorer, and a properly working camera if using such input type.
 #### 1.3.4.3 Interfaces to other applications
+The APIs we are utilizing operate on free trial basis with limited credits, hence connection to these services might be disrupted upon credit depletion.
 #### 1.3.4.4 Parallel operation
-#### 1.3.4.5 Audit functions
-#### 1.3.4.5 Control functions
-#### 1.3.4.6 Signal handshake protocols
-#### 1.3.4.7 Quality requirements
+Email sending is facilitated using ThreadPoolExecutor; although asynchronous, operations are constrained by available RAM. An application can use hundreds to a few thousand threads, but we limit usage to a maximum of 250 threads due to system resource limitations.
 #### 1.3.4.8 Critically to the application
+User's personal information is stored in the database; only passwords are encrypted. In case of a system breach, unauthorized access and data manipulation are possible due to limited security measures in place.
 #### 1.3.4.9 Phyisical/Mental considerations
+The algorithm responds to the provided books without analyzing how the content might affect the user. If users input books on sensitive topics, they will receive recommendations on the same, thus we cannot be responsible for this aspect.
 
 ## 1.4 Definitions
 * Badge/Milestone: Reward earned by the user after registering a certain amount of books read. These will be displayed in the reader’s profile, in the way of visually appealing symbols that shows their reading achievements.
@@ -293,8 +295,18 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 * WCAG: Stands for Web Content Accessibility Guidelines. These are guidelines for making web content more accesible to people with disabilities and users in general.
 * Web Responsive: This refers to the application's design and layout dynamically adjusting to provide an optimal user experience on various screen sizes and formats, such as laptops, tablets, and smartphones.
 
-# 2. References
+# 2 References
+## 2.1 Sample input/output formats
 
+
+## 2.2 Supporting or background information 
+Our service is a web application developed in Django and using powerful services like ChatGPT, Cloud Vision from Google, Google Books API, etc. It incorporates many useful tools for all public, because it can give recommendations based on user's previously read books, but also recommend books to people who have never read before, based only on their likes and interests.
+
+
+It makes looking for books recommendations easier and faster. Compared to a human, it provides more accurate and trustworthy recommendations since it is based on actual similarities and not biased towards the reader's own feelings and experiences.
+
+## 2.3 A description of the problems to be solved by the software
+Over the years, the trend of reading has significantly declined. This has both social and economic repercussions. Per capita visits to bookstores are now being reported less frequently, impacting sales and revenues. Moreover, individuals who still maintain a reading habit often struggle to find material related to their interests. We are facing a lack of a comprehensive tool that encourages people to strengthen their reading habits and provides bookstores with a way to increase their profits by offering recommendations based on their catalog.
 
 # 3. Specific requirements
 ## 3.1 External interfaces
