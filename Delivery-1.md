@@ -359,11 +359,11 @@ Over the years, the trend of reading has significantly declined. This has both s
 
 
 ## 3.4 Performance requirements
-* PR01:
-* PR02:
-* PR03:
-* PR04:
-* PR05:
+* PR01: The system must support a maximum signals per execution of 100 simultaneous users in port 8000. (Django's port)
+* PR02: The system must provide users with book recommendations within 3 seconds of submitting their reading history.
+* PR03: Users' reading history must remain accurate and unchanged over time.
+* PR04: The system should display an error message on screen when overloaded and APIs are unresponsive.
+* PR05: Up to 100 threads daily could be enabled for newsletter sending via SMTP.
 
 ## 3.5 Logical database requirements
 * LDR01: The system must be able to ensure unique email addresses for every user registered.
