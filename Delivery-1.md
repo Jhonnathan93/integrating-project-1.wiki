@@ -278,7 +278,7 @@ Stable internet connection, functional file explorer, and a properly working cam
 #### 1.3.4.3 Interfaces to other applications
 The APIs we are utilizing operate on free trial basis with limited credits, hence connection to these services might be disrupted upon credit depletion.
 #### 1.3.4.4 Parallel operation
-Email sending is facilitated using ThreadPoolExecutor; although asynchronous, operations are constrained by available RAM. An application can use hundreds to a few thousand threads, but we limit usage to a maximum of 250 threads due to system resource limitations.
+Email sending is facilitated using ThreadPoolExecutor; although asynchronous, operations are constrained by available RAM. An application can use hundreds to a few thousand threads, but we limit usage to a maximum of 100 threads due to system resource limitations.
 #### 1.3.4.8 Critically to the application
 User's personal information is stored in the database; only passwords are encrypted. In case of a system breach, unauthorized access and data manipulation are possible due to limited security measures in place.
 #### 1.3.4.9 Phyisical/Mental considerations
@@ -360,6 +360,7 @@ Over the years, the trend of reading has significantly declined. This has both s
 
 ## 3.4 Performance requirements
 * PR01: The system must support a maximum signals per execution of 100 simultaneous users in port 8000. (Django's port)
+Ref: https://www.elastic.co/guide/en/siem/guide/current/tcp-port-8000-activity-to-the-internet.html
 * PR02: The system must provide users with book recommendations within 3 seconds of submitting their reading history.
 * PR03: Users' reading history must remain accurate and unchanged over time.
 * PR04: The system should display an error message on screen when overloaded and APIs are unresponsive.
