@@ -205,9 +205,56 @@ BookNexus supports the use of built-in cameras. Users can capture images of book
 
 
 #### 1.3.1.4 Software interfaces
+In addition to the APIs presented in 1.3.1.1, BookNexus uses other software interfaces for its correct operation. Among these services we have:
+-	The operating system is Windows 11 Home – Version 22H2.
+-	To connect all the parts of the project we use the MVT (Model View Template) structure provide by Django.
+-	The data management system is the ORM given by Django together with SQLite.
+-	Some special packages like Thread Pool Executors from the Python library current.futures for parallelizing the sending of e-mails and MediaStream from JavaScript to recollect pictures when the user wants to send them as input for recommendations.
+
 #### 1.3.1.5 Communications interfaces
+BookNexus works with multiple communications interfaces like:
+-	Connection with the 8000 port to run the Django project.
+-	Database management through SQLite.
+-	GUIs.
+-	APIs.
+-	Built-in cameras on devices.
+-	STMP 587 port connected to smtp.gmail.com port to send the newsletters.
+
 #### 1.3.1.6 Memory
+* Hard Drive
+The project is developed within a Python virtual environment. There are the libraries and necessary programs for the application's execution. However, it's important to consider the space occupied by the operating system, web browser, additional files, etc. This means that the minimum memory required for the project is 256 MB, but in total, approximately 8 GB of disk space is recommended to account for the combined usage.
+
+* RAM
+Based on our research, to ensure that port 8000 (where Django is deployed) remains stable, and the components responsible for communication and the operating system operate smoothly, a minimum of 4 GB of available RAM is recommended. This allocation helps prevent collapses or disruptions in the operation of Django and its related services.
+
 #### 1.3.1.7 operations
+##### 1.3.1.7.2 Modes of operations
+The user can:
+- Clicking Buttons
+- Type text
+- Take or upload pictures
+- Select menu options
+
+##### 1.3.1.7.2 Periods of interactive and unattended operations
+- Interactive operations:
+
+These are operations where the user inputs text, takes photos, fills out forms, edits profile settings, etc. Anything that involves an action initiated by the user.
+
+
+- Unattended operations:
+
+These functions support data processing within the system. This could encompass tasks like data validation, report generation, calculations, and more.
+
+
+##### 1.3.1.7.3	Data processing functions
+- Data Validation
+- Analysus of Book’s information
+- User Profile Matching
+- Calculation of Recommendation based on special features
+
+##### 1.3.1.7.4	Backup and recovery operations
+While a dedicated data recovery system may not be present, the team has some practices aim to protect user data, ensure project continuity, and offer a degree of data recovery preparedness through the utilization of Git and GitHub for version control and cloud-based storage.
+
 #### 1.3.1.8 Site adaptation requirements
 
 
