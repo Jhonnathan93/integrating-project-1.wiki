@@ -1,12 +1,3 @@
-# Django group activity
-![code for models](https://user-images.githubusercontent.com/140737841/261196911-0e8d6679-e35d-4be4-a8c7-a3dab7efbcdd.png)
-![admin](https://user-images.githubusercontent.com/140737841/261197188-f22a7c1e-ff87-4d06-9a35-7957313d56c0.png)
-![admin](https://user-images.githubusercontent.com/140737841/261197341-d3d9c499-adba-4503-b30f-2652cece1cd1.png)
-![running](https://user-images.githubusercontent.com/140737841/261197508-7873fc91-5fd7-414f-ad0c-b3e19c8ad184.png)
-![running](https://user-images.githubusercontent.com/140737841/261197800-ead84522-58ab-49b7-be51-30197521eff8.png)
-![running](https://user-images.githubusercontent.com/140737841/261197918-89cf9a0f-5d90-4e78-98a4-b550f8052e5f.png)
-![running](https://user-images.githubusercontent.com/140737841/261198185-ec49274c-422f-4138-9b06-2386e2142fba.png)
-
 # Product vision board
 ![Product vision board](https://github.com/jhothinnan/Images/blob/main/Purple%20Minimalist%20Product%20Vision%20Board%20Brainstorm.png?raw=true)
 # Requirements
@@ -31,3 +22,13 @@
 20. The system **Won't** offer social media integration.
 # Domain model
 ![Domain model](https://github.com/jhothinnan/Images/blob/main/Dominio.png?raw=true)
+# Django group activity
+![code for models](https://user-images.githubusercontent.com/140737841/261196911-0e8d6679-e35d-4be4-a8c7-a3dab7efbcdd.png)
+![admin](https://user-images.githubusercontent.com/140737841/261197188-f22a7c1e-ff87-4d06-9a35-7957313d56c0.png)
+![admin](https://user-images.githubusercontent.com/140737841/261197341-d3d9c499-adba-4503-b30f-2652cece1cd1.png)
+![running](https://user-images.githubusercontent.com/140737841/261197508-7873fc91-5fd7-414f-ad0c-b3e19c8ad184.png)
+![running](https://user-images.githubusercontent.com/140737841/261197800-ead84522-58ab-49b7-be51-30197521eff8.png)
+![running](https://user-images.githubusercontent.com/140737841/261197918-89cf9a0f-5d90-4e78-98a4-b550f8052e5f.png)
+![running](https://user-images.githubusercontent.com/140737841/261198185-ec49274c-422f-4138-9b06-2386e2142fba.png)
+# Sprint 1 Video
+https://youtu.be/ya2JYCbXEq4
