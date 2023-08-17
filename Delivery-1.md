@@ -119,21 +119,68 @@ UR01: If a user enters an invalid email during the login process, the applicatio
 
 
 #### 1.3.1.2 User interfaces
-* First Interface: Home Page
 
+##### **Required Screen Format:**
 
-This interface is shown to the user inicialy. It has the buttons for signing and login, but also the 3 spaces to copy the books the algorithm will use to make recommendations, and a menu to select genres, text format and amount of pages the user preffers.
+BookNexus is designed to perform optimally on different devices. For computers, we consider a minimum width of 1024 pixels, for tablets, the range is from 1024 to 768, and for cell phones, the range is between 320 to 480 pixels. The user interface format comprises the following elements:
+    - A header with the application logo, a button to return to the home page, and sign-in/register buttons.
+    - Specific main content for each page.
 
-* Second Interface: Books Recommendations
+##### **First Interface: Home Page**
 
+This interface is the user's initial view. It includes buttons for signing in and logging in, as well as three spaces to input book titles that the algorithm will use to provide recommendations. There's also a menu to select preferred genres, text formats, and desired number of pages.
 
-When the user types in the Home page all the required information and press the submit button, is taken to the recommendations interface. There are the books and of each one the user can see its cover, title and description.  
+  - To-DO:
+    - Navigation bar containing:
+      - Project name (BookNexus)
+      - Home button (in this case, it reloads the page since it's the home)
+      - Sign-in/register buttons
+    - Three spaces to enter book titles and authors.
+    - Multi-choice menu:
+      - Select preferred literary genre (fantasy, romance, history)
+      - Select text format (biography, novel, scientific)
+      - Number of pages (less than 100p, between 100 and 500, more than 500)
 
-* Third Interface: User’s Profile
+  - Don't:
+    - This panel doesn't display book recommendations.
 
+##### **Second Interface: Book Recommendations**
 
-If the user press the signing/login button is taken to the user’s profile interface. There the user can see its username, profile picture, read later list, reading lists and recent books.
+Once the user enters all the required information on the Home page and presses the submit button, they are directed to the recommendations interface. Here, the user can view book cards, each containing the book's cover, title, author, description, and a purchase link.
 
+  - To-DO:
+    - Navigation bar containing:
+      - Project name (BookNexus)
+      - Home button leading to Home Page
+      - Sign-in/register buttons or profile button if already registered.
+    - Cards displaying book content:
+      - Cover
+      - Book title
+      - Author
+      - Description
+      - Purchase link
+
+  - Don't:
+    - The author of the book is not explicitly displayed.
+    - Reading lists are not visible from this view.
+
+##### **Third Interface: User's Profile**
+
+If the user presses the sign-in/login button, they are directed to the user's profile interface. Here, the user can view their username, profile picture, "read later" list, reading lists, and recently accessed books.
+
+  - To-Do:
+    - Navigation bar containing:
+      - Project name (BookNexus)
+      - Home button leading to Home Page
+    - User information displayed:
+      - Profile picture
+      - Username
+    - "Read later" list displayed
+    - Reading lists displayed
+    - Recent books displayed
+
+  - Don't:
+    - The displayed books are those the user has entered recently, not recommendations.
 
 
 #### 1.3.1.3 Hardware interfaces
