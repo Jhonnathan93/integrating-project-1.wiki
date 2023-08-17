@@ -306,7 +306,7 @@ After entering the information, click on the submit button. After this action th
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/7ccda45a-3df5-4117-94b5-a2dd2399eaf5)
 
 
-If the user wishes to continue using the tool, he/she can click on the upper left corner and go to the register window. 
+If the user wishes to continue using the tool, they can click on the upper left corner and go to the register window. 
 
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/6f225faa-a914-41c5-a147-607801c0ba32)
 
@@ -359,7 +359,11 @@ Over the years, the trend of reading has significantly declined. This has both s
 
 
 ## 3.4 Performance requirements
-
+* PR01:
+* PR02:
+* PR03:
+* PR04:
+* PR05:
 
 ## 3.5 Logical database requirements
 * LDR01: The system must be able to ensure unique email addresses for every user registered.
