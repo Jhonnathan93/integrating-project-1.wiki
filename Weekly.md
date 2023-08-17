@@ -45,3 +45,6 @@ I do not understand some concepts so in a meeting we will hold with the teacher 
 Another problem I'm facing is that there is not a lot of time to finish all the activities, so I plan on asking my teammate, Manuela Castaño, if she could help me with one of the tasks.
 
 ## Jhonnathan Ocampo
+During this week, we successfully completed all the remaining activities for Sprint 1, using the template provided by the instructor as a starting point. Specifically, I took the responsibility of formulating the project's constraints, defining the scope of the application, and outlining the functions of the web page. As a team effort, we produced the video presentation for this milestone and accomplished all the tasks assigned in class, including creating the high-level design, participating in the group Django workshop, and developing the domain model.
+
+For the upcoming demo, my main focus was on designing and structuring the HTML/CSS components of the project. This collective effort has allowed us to achieve our objectives for this sprint and make substantial progress towards the project's completion.
