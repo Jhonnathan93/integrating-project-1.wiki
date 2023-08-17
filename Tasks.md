@@ -32,3 +32,5 @@
 ![running](https://user-images.githubusercontent.com/140737841/261198185-ec49274c-422f-4138-9b06-2386e2142fba.png)
 # Sprint 1 Video
 https://youtu.be/ya2JYCbXEq4
+# high level design
+![High level design](https://github.com/jhothinnan/Images/blob/main/Dise%C3%B1o%20de%20alto%20nivel%20(1).png?raw=true)
