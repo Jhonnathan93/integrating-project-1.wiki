@@ -1,3 +1,6 @@
+# Django group activity
+
+
 # Product vision board
 ![Product vision board](https://github.com/jhothinnan/Images/blob/main/Purple%20Minimalist%20Product%20Vision%20Board%20Brainstorm.png?raw=true)
 # Requirements
