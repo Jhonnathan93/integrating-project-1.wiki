@@ -184,6 +184,26 @@ If the user presses the sign-in/login button, they are directed to the user's pr
 
 
 #### 1.3.1.3 Hardware interfaces
+##### Camera Integration
+
+BookNexus supports the use of built-in cameras. Users can capture images of book covers using the camera's functionality directly within the web application. This feature simplifies the process of adding books to their reading history, enhancing the overall user experience.
+
+  - Ports
+    - No specific ports are required. The JavaScript MediaStream API allows access to the device's camera and microphone directly from the browser without the need for port usage.
+
+  - Instructions
+    - The browser will request permission to use the camera.
+    - Once the camera is active, it will display a live image preview and provide a button to capture photos.
+    - After taking the photo, the user will be given the option to either send the photo or retake it.
+
+  - Supported Devices
+    - BookNexus supports the use of built-in cameras on devices such as smartphones, tablets, and computers.
+
+  - Device Support and Protocols
+    - A request is sent to the browser to access the camera and obtain its multimedia content.
+    - A window is displayed on the web page with camera dimensions, allowing the user to take a photo.
+
+
 #### 1.3.1.4 Software interfaces
 #### 1.3.1.5 Communications interfaces
 #### 1.3.1.6 Memory
