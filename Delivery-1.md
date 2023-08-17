@@ -297,6 +297,21 @@ The algorithm responds to the provided books without analyzing how the content m
 
 # 2 References
 ## 2.1 Sample input/output formats
+To receive a recommendation, the user will first have to provide 3 book titles and select the options that are most similar to their tastes, in this way the application will process the data and give recommendations. 
+
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/134bbaf6-a943-47d1-9280-806bc72b1ab5)
+
+After entering the information, click on the submit button. After this action the user is sent to the tab where the recommendations given by the algorithm are stored. 
+
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/7ccda45a-3df5-4117-94b5-a2dd2399eaf5)
+
+
+If the user wishes to continue using the tool, he/she can click on the upper left corner and go to the register window. 
+
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/6f225faa-a914-41c5-a147-607801c0ba32)
+
+
+Once the login or registration procedure is completed, this tab will be displayed containing the user information on one side and the books and lists data on the other side.
 
 
 ## 2.2 Supporting or background information 
