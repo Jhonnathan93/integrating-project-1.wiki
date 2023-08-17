@@ -255,9 +255,6 @@ These functions support data processing within the system. This could encompass 
 ##### 1.3.1.7.4	Backup and recovery operations
 While a dedicated data recovery system may not be present, the team has some practices aim to protect user data, ensure project continuity, and offer a degree of data recovery preparedness through the utilization of Git and GitHub for version control and cloud-based storage.
 
-#### 1.3.1.8 Site adaptation requirements
-
-
 ### 1.3.2 Product functions
 The following is a list that summarizes the behavior of the product and its outcomes. The product:
 
@@ -297,6 +294,7 @@ Furthermore, people with other disabilities or low expertise with technology, mi
 * Web Responsive: This refers to the application's design and layout dynamically adjusting to provide an optimal user experience on various screen sizes and formats, such as laptops, tablets, and smartphones.
 
 # 2. References
+
 
 # 3. Specific requirements
 ## 3.1 External interfaces
