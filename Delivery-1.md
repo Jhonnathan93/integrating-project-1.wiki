@@ -327,26 +327,8 @@ Over the years, the trend of reading has significantly declined. This has both s
 ## 3.1 External interfaces
 
 ### 3.1.1 GUIs
-Name | Book Spaces | Category Menu
-------------- | -------------
-Description of purpose | Take pictures of the book’s covers.
-Source of input or destination of output | The source is the built-in device, and the destination a temporal folder
-Valid range | Valid range is an image of minimum 1024 x 768 px.
-Units of measure | NA 
-Timing | As the user can retake the picture a lot of times, no time limit is set. 
-Relationships to other inputs/outputs | Is the input of Cloud Vision API 
-Data formats | JPG, JPEG, PNG. 
 
 ### 3.1.2 APIs
-Name | Camera
-------------- | -------------
-Description of purpose | Take pictures of the book’s covers.
-Source of input or destination of output | The source is the built-in device, and the destination a temporal folder
-Valid range | Valid range is an image of minimum 1024 x 768 px.
-Units of measure | NA 
-Timing | As the user can retake the picture a lot of times, no time limit is set. 
-Relationships to other inputs/outputs | Is the input of Cloud Vision API 
-Data formats | JPG, JPEG, PNG. 
 
 ### 3.1.3 Hardware
 Name | Camera
