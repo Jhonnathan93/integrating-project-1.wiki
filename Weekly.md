@@ -53,8 +53,10 @@ For the upcoming demo, my main focus was on designing and structuring the HTML/C
 ## Manuela Castaño
 ## Santiago Neusa
 ## Jhonnathan Ocampo
+Following the presentation of this deliverable, while we didn't encounter any specific code corrections, we did engage in a comprehensive review of concepts, particularly focusing on data analytics and gamification. While we didn't produce tangible product developments within the past week, our strategic planning is poised to translate into tangible progress during this upcoming sprint.
 
 ## Week 6
 ## Manuela Castaño
 ## Santiago Neusa
 ## Jhonnathan Ocampo
+We engaged in a productive discussion with the project managers, where we succinctly presented the project idea. Following this, they assigned us specific tasks that would grant them access to the repository. Moving forward, our focus will shift towards the development of the second deliverable, centered around refining the architecture. Additionally, we plan to enhance the program's demo by leveraging the provided tools, such as the login feature they have furnished us with.
