@@ -52,16 +52,43 @@ For the upcoming demo, my main focus was on designing and structuring the HTML/C
 # Week 5
 ## Manuela Castaño
 ## Santiago Neusa
+**Last Week's Accomplishments:**
+- Prepared the pitch.
+- Prepared the presentation.
+- Made final touches to the project and the Wiki.
+
+**Goals for This Week:**
+- In the upcoming week, I will focus on other subjects at the university. However, I will continue to review some details mentioned by the professor during the presentation to make corrections and steer the project in the right direction.
+
+**Obstacles:**
+- Procrastination is a significant obstacle. The professor mentioned that we should dedicate 6 hours each week to the project, but sometimes I think that since the task is short, I can postpone it. However, that's not the right approach.
+- Estimating the time required for activities is also a challenge. I often think that a task will take a certain amount of time, but end up spending more time than I initially planned.
 ## Jhonnathan Ocampo
 Following the presentation of this deliverable, while we didn't encounter any specific code corrections, we did engage in a comprehensive review of concepts, particularly focusing on data analytics and gamification. While we didn't produce tangible product developments within the past week, our strategic planning is poised to translate into tangible progress during this upcoming sprint.
 
 # Week 6
 ## Manuela Castaño
 ## Santiago Neusa
+**Last Week's Activities:**
+- After the presentation last week, I took some time to rest. However, I focused on addressing specific issues with my computer, as I had a problem with GitHub's connection (unresolved). I also reviewed some HTML and Django concepts.
+
+**Plans for This Week:**
+- Complete workshop 2 for the class and begin researching how to work with the ChatGPT API, as it is essential for several requirements of our application.
+
+**Challenges:**
+- The issue with my computer's GitHub connection persists. I hope not to procrastinate too much and avoid leaving tasks for later. I also need to catch up on reading the documents the professor has been sending and completing some tasks for the Wiki.
 ## Jhonnathan Ocampo
 We engaged in a productive discussion with the project managers, where we succinctly presented the project idea. Following this, they assigned us specific tasks that would grant them access to the repository. Moving forward, our focus will shift towards the development of the second deliverable, centered around refining the architecture. Additionally, we plan to enhance the program's demo by leveraging the provided tools, such as the login feature they have furnished us with.
 
 # Week 7
 ## Manuela Castaño
 ## Santiago Neusa
+**Last Week's Activities:**
+- I researched the ChatGPT API and somewhat resolved the GitHub issue I had been facing.
+
+**Plans for This Week:**
+- Prepare for the upcoming Submission 2, which is due next week.
+
+**Obstacles:**
+- At the moment, I haven't fully understood the requirements for the upcoming submission, so I need to carefully review the instructions to clarify any doubts I might have.
 ## Jhonnathan Ocampo
