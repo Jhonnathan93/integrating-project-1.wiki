@@ -34,5 +34,9 @@
 https://youtu.be/ya2JYCbXEq4
 # high level design
 ![High level design](https://github.com/jhothinnan/Images/blob/main/Dise%C3%B1o%20de%20alto%20nivel%20(1).png?raw=true)
+# Deployment Diagram
+![deployment-diagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140737841/0e4aa4a9-3d09-4db9-9361-360f014dd690)
+
 # Components
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/46403023-fed9-471b-b90d-826830da19e6)
+
