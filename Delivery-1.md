@@ -400,3 +400,5 @@ Ref: https://www.elastic.co/guide/en/siem/guide/current/tcp-port-8000-activity-t
 * The system must implement a consistent navigation menu or interface across all pages, this include maintaining a consistent design language, including color schemes, typography, and visual elements, to create a cohesive appearance.
 * The users must be able to easily return to the homepage from any page on the website, achieved through a prominent logo or a "Home" link in the navigation menu.
 * The system must provide a way for users to deliver feedback, report issues, or contact support.
+# Video
+https://youtu.be/ya2JYCbXEq4
