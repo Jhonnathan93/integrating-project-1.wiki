@@ -30,8 +30,6 @@
 ![running](https://user-images.githubusercontent.com/140737841/261197800-ead84522-58ab-49b7-be51-30197521eff8.png)
 ![running](https://user-images.githubusercontent.com/140737841/261197918-89cf9a0f-5d90-4e78-98a4-b550f8052e5f.png)
 ![running](https://user-images.githubusercontent.com/140737841/261198185-ec49274c-422f-4138-9b06-2386e2142fba.png)
-# Sprint 1 Video
-https://youtu.be/ya2JYCbXEq4
 # high level design
 ![High level design](https://github.com/jhothinnan/Images/blob/main/Dise%C3%B1o%20de%20alto%20nivel%20(1).png?raw=true)
 # Deployment Diagram
