@@ -342,26 +342,26 @@ Relationships to other inputs/outputs | Is the input of Cloud Vision API
 Data formats | JPG, JPEG, PNG. 
 
 ## 3.2 Functions
-* FR01: If the user wants to create an account, the system Must provide the user the ability to create a new account.
-* FR02: If the user has already created an account, the system Must provide the user the ability to log in with an existing account.
-* FR03: The system Must provide the logged-in user the ability to edit their information (such as their name).
-* FR04: The system Could incorporate gamification elements, such as earning badges or rewards for achieving reading milestones.
-* FR05: The system Must store books that have already been read by the user in order to prevent recommending them.
-* FR06: The system Should prioritize the recommendation of books that have a good rating.
-* FR07: If the person is not logged in, then the system Should be able to recommend to guests, books based only on their input.
-* FR08: If a user wants to share book recommendations, the Book Management Subsystem Could provide the logged-in user the ability to create between 1 and 3 reading-list for sharing with others.
-* FR09: The system Must provide any user with the ability to view information about the books, such as the author or synopsis.
-* FR10: The system Could redirect the user to a page where they can purchase the books.
-* FR11: The application Could offer filter options or additional preferences that the user can choose to receive more tailored book recommendations.
-* FR12: The system Could allow the user to enter the books that they already read, through photos.
-* FR13: The system Must analyze the user's reading history and preferences to generate personalized book recommendations.
-* FR14: The system Could implement a "Surprise Me" feature, suggesting books outside the user's usual preferences to encourage exploration.
-* FR15: The system Should allow users to mark books as "read later", incorporating these choices into future suggestions.
-* FR16: The system Must offer a comprehensive help and support section, including FAQs and user guides.
-* FR17: The system Should allow users to view other readers reading lists.
-* FR18: The system must automatically refresh the book catalog used for generating recommendations in order to integrate new book data into the catalog.
-* FR19: Users must be able to manage their reading listS. This includes the capability to delete any reading list they have created and to edit the content of the reading lists.
-* FR20: The system should enable users to search for books and add them to a reading list by selecting the desired books from the search results.
+* FR01: If the user wants to create an account, then the system must provide users with the ability to create a new account by providing a registration form that includes name, email, password, date of birth, gender, username, real-time data validation (CAPTCHA), messages of error and success (depending on if the form registration was done correctly), collection of the user's reading preferences, and their history of books read.
+* FR02: If the user has already created an account, then the system must provide users with the ability to log in with an existing account through a login form that asks for their username and password, displaying an error message if the form has not been filled out with valid account credentials.
+* FR03: The system must provide logged-in users with the ability to edit their profile, including changing their name, password, gender, and book preferences. This functionality must be available through the "Edit Profile" option in the user account and must require confirmation from the user before saving changes.
+* FR04: The system could include gamification elements for logged-in users, such as the ability to earn badges or rewards for reaching significant reading milestones. These gamification elements will be used to motivate and reward users for their active participation in the reading platform.
+* FR05: The system must provide the logged user with the ability to register books that they have already read in the past to prevent the system from generating duplicate recommendations for those books in the future.
+* FR06: The system should recommend books that have positive ratings.
+* FR07: If a user is not logged into the system, then the system must be able to generate book recommendations based solely on the information provided by the user through a form. This form must include at least three books that will guide the recommendations, the desired number of pages for the recommended book, the genre, and the type of book.
+* FR08: If a logged-in user wants to share book recommendations, then the Book Management Subsystem could allow the user to create between 1 and 3 reading lists that will allow users to organize and manage their reading preferences by adding books they want.
+* FR09: The system must offer all users the ability to view detailed information about books after requesting a recommendation, including details such as book title, author, synopsis, genre, year of publication, number of pages, and ISBN.
+* FR10: If a user wants to buy a book presented in a recommendation generated by the system, then the system could display a button that, when clicked, will redirect the user to an external page where they can purchase the desired book.
+* FR11: The application should be able to provide users with the ability to use filter options that allow them to customize their search criteria and receive book recommendations more tailored to their interests.
+* FR12: If a user wishes to register a book as read using images or photographs of the book covers, the system should display a button that allows the user to upload images of the book covers to register them as read.
+* FR13: The system should analyze the user's reading history and preferences to generate highly personalized book recommendations that are tailored to each user's reading habits and tastes.
+* FR14: If the user wishes to receive a book recommendation that is not based on their reading preferences, the system could provide the user with the ability to select the "Surprise me" option. By clicking on this function, the system will suggest books that are outside the user's typical preferences to motivate the user to explore new genres and authors.
+* FR15: The system could provide logged-in users with the ability to mark books as "read later" by clicking on them while viewing them in a recommendation. These marked books will be considered in future suggestions to avoid including them again. In addition, from their profile, the user will have the ability to unmark books previously marked as "read later" in case they have never read them or mark them as already read.
+* FR16: The system must provide the user with the ability to access a complete help and support section, whose access link will be found in the footer of the page, which includes frequently asked questions (FAQ) and detailed user guides for the application.
+* FR17: If a registered user shares a reading list with another registered user, the system should allow the user who received the reading list to view the page of the reading list shared by the user who shared it.
+* FR18: The system must automatically refresh the book catalog used for generating recommendations to integrate new book data into the catalog.
+* FR19: If a user who created a reading list wishes to edit the list details, the system must provide the user with the ability to manage their reading lists through their profile section. This includes the ability to delete any reading lists they have created or the ability to edit the content of existing reading lists, including details such as the name, cover image, description, and the books within the reading list.
+* FR20: If a user wants to add a book to one of their reading lists, the system will enable users to search for books and add them to a reading list by selecting the desired books from the search results.
 ## 3.3 Usability requirements
 * UR01: If a user enters an invalid email during the login process, the application must display a warning indicating the email is incorrect and allow the user to re-enter their email.
 * UR02: The application must display a message inviting the reader to use the Recommendations tool in the webpage main dashboard. 
