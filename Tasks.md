@@ -1,4 +1,4 @@
-# First Delivery
+# Delivery 1
 ## Product vision board
 ![Product vision board](https://github.com/jhothinnan/Images/blob/main/Purple%20Minimalist%20Product%20Vision%20Board%20Brainstorm.png?raw=true)
 ## Requirements
@@ -32,7 +32,7 @@
 ![running](https://user-images.githubusercontent.com/140737841/261197918-89cf9a0f-5d90-4e78-98a4-b550f8052e5f.png)
 ![running](https://user-images.githubusercontent.com/140737841/261198185-ec49274c-422f-4138-9b06-2386e2142fba.png)
 
-# Second Delivery
+# Delivery 2
 ## High-level design
 ![High level design](https://github.com/jhothinnan/Images/blob/main/Dise%C3%B1o%20de%20alto%20nivel%20(1).png?raw=true)
 ## Deployment Diagram
