@@ -32,11 +32,15 @@
 ![running](https://user-images.githubusercontent.com/140737841/261197918-89cf9a0f-5d90-4e78-98a4-b550f8052e5f.png)
 ![running](https://user-images.githubusercontent.com/140737841/261198185-ec49274c-422f-4138-9b06-2386e2142fba.png)
 
-# Delivery 2
 ## High-level design
 ![High level design](https://github.com/jhothinnan/Images/blob/main/Dise%C3%B1o%20de%20alto%20nivel%20(1).png?raw=true)
+
+# Delivery 2
+
 ## Deployment Diagram
 ![deployment-diagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140737841/0e4aa4a9-3d09-4db9-9361-360f014dd690)
 ## Components
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/46403023-fed9-471b-b90d-826830da19e6)
+## Data Model
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/44098ed2-c5c5-499f-b8f8-b6611efd0ef9)
 
