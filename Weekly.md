@@ -92,3 +92,11 @@ We engaged in a productive discussion with the project managers, where we succin
 **Obstacles:**
 - At the moment, I haven't fully understood the requirements for the upcoming submission, so I need to carefully review the instructions to clarify any doubts I might have.
 ## Jhonnathan Ocampo
+
+# Week 8
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
