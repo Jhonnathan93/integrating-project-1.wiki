@@ -1,11 +1,12 @@
-# Week 2
+# Week 2 - July 27
 ## Manuela Castaño
 The project was not started since there was no class last week.
 ## Santiago Neusa
 There was no work done since there was no class last week. Yet, for next week I plan on reading the documents that the teacher uploaded to interactiva virtual and do the homework that she assigned during class.
 ## Jhonnathan Ocampo
 No progress was made during the past week because we didn't have class. 
-# Week 3
+
+# Week 3 - August 03
 ## Manuela Castaño
 We've materialized our abstract ideas and hopes for this project into defined concepts. We did an exhaustive analytic process, like evaluating the problem and researching about possible solutions, as well as formulating questions about the importance of our project. We wrote functional requirements for the app, and a Product Vision Board that represents the target public and the distinguishing factor that make the product stand out from other services.
 
@@ -27,7 +28,7 @@ Additionally, we've done a Product Vision Board. This board not only encapsulate
 
 This week, we are going to conclude the development of deliverable 1: Project Definition and Software Requirements Specifications. To achieve this, we will leverage the work already laid during the requirement definition phase and follow the trajectory outlined in our visioning process. Our goal is to synthesize idea of the project into a compelling Elevator Pitch, designed to captivate and engage our audience.
 
-# Week 4
+# Week 4 - August 10
 ## Manuela Castaño
 During this week, our team focused on the documentation and writing of the academic paper related to the project. We read all the official documents, some examples, did research on the internet and started writing about all the aspects of the project. I was in charge of the user characteristics or target public, usability and database requirements, and general researching.
 
@@ -49,7 +50,7 @@ During this week, we successfully completed all the remaining activities for Spr
 
 For the upcoming demo, my main focus was on designing and structuring the HTML/CSS components of the project. This collective effort has allowed us to achieve our objectives for this sprint and make substantial progress towards the project's completion.
 
-# Week 5
+# Week 5 - August 17
 ## Manuela Castaño
 ## Santiago Neusa
 **Last Week's Accomplishments:**
@@ -66,7 +67,7 @@ For the upcoming demo, my main focus was on designing and structuring the HTML/C
 ## Jhonnathan Ocampo
 Following the presentation of this deliverable, while we didn't encounter any specific code corrections, we did engage in a comprehensive review of concepts, particularly focusing on data analytics and gamification. While we didn't produce tangible product developments within the past week, our strategic planning is poised to translate into tangible progress during this upcoming sprint.
 
-# Week 6
+# Week 6 - August 24
 ## Manuela Castaño
 ## Santiago Neusa
 **Last Week's Activities:**
@@ -80,7 +81,7 @@ Following the presentation of this deliverable, while we didn't encounter any sp
 ## Jhonnathan Ocampo
 We engaged in a productive discussion with the project managers, where we succinctly presented the project idea. Following this, they assigned us specific tasks that would grant them access to the repository. Moving forward, our focus will shift towards the development of the second deliverable, centered around refining the architecture. Additionally, we plan to enhance the program's demo by leveraging the provided tools, such as the login feature they have furnished us with.
 
-# Week 7
+# Week 7 - August 31
 ## Manuela Castaño
 ## Santiago Neusa
 **Last Week's Activities:**
@@ -93,7 +94,70 @@ We engaged in a productive discussion with the project managers, where we succin
 - At the moment, I haven't fully understood the requirements for the upcoming submission, so I need to carefully review the instructions to clarify any doubts I might have.
 ## Jhonnathan Ocampo
 
-# Week 8
+# Week 8 - September 07
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
+# Week 9 - September 14
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
+# Week 10 - September 21
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
+# Week 11 - September 28
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
+# Week 12 - October 05
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
+# Week 13 - October 12
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
+# Week 14 - October 19
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
+# Week 15 - October 26
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
+# Week 16 - November 02
+## Manuela Castaño
+
+## Santiago Neusa
+
+## Jhonnathan Ocampo
+
+# Week 17 - November 09
 ## Manuela Castaño
 
 ## Santiago Neusa
