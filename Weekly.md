@@ -52,6 +52,7 @@ For the upcoming demo, my main focus was on designing and structuring the HTML/C
 
 # Week 5 - August 17
 ## Manuela Castaño
+After talking about the project in the oral presentation, I realized we have a lot to do, and a couple of errors to correct. The hardest part was trying to not compare our team with the rest of the teams, even if the others had attained more functionality in their website, or their design was prettier. We want to focus on prioritizing funcionality over cute design, since we can leave those small non-functional details for the last sprint.
 ## Santiago Neusa
 **Last Week's Accomplishments:**
 - Prepared the pitch.
