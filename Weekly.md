@@ -118,6 +118,8 @@ I still do not have full knowledge of how to perform the validations to compleme
 
 ## Jhonnathan Ocampo
 
+During this week, my productivity was somewhat limited due to health issues and the temporary unavailability of my work equipment, which experienced technical problems. Despite these challenges, I managed to make some progress by advancing the component diagram for our project. Looking ahead, my primary goal for the upcoming week is to ensure the completion of all pending tasks, as they hold significant importance for the project's development. I plan to resume my regular work routine, contributing effectively to our project's success.
+
 # Week 9 - September 14
 ## Manuela Castaño
 
