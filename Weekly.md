@@ -70,6 +70,7 @@ Following the presentation of this deliverable, while we didn't encounter any sp
 
 # Week 6 - August 24
 ## Manuela Castaño
+We had our first encounters with the project managers of higher semesters. Their positive comments served as motivation to us, since hearing people with higher knowledge say that we're on the right track, is very fulfilling. The hardest part was knowing what's next. Between all the pending functional requirements, it's hard to determine what points are the most urgent to complete for this sprint. Also, estimating the time that it will take to finish certain tasks, is really hard. Because of my inexperience, simple things take longer. We hope to be more organized in our time, and assign more adequately requirements to each member.
 ## Santiago Neusa
 **Last Week's Activities:**
 - After the presentation last week, I took some time to rest. However, I focused on addressing specific issues with my computer, as I had a problem with GitHub's connection (unresolved). I also reviewed some HTML and Django concepts.
