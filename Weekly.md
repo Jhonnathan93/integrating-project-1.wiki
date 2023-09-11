@@ -99,6 +99,7 @@ I've been trying to comprehend the design of the deployment diagram but it has b
 
 # Week 8 - September 07
 ## Manuela Castaño
+This week has been the most stressful one. I realized there was a lot more to Reading Lists than I thought. I've been having trouble with storing the books an user wants to add to a reading list. Also, the google books API isn't retrieving the correct url for the book covers so that's also a problem. Additionally, my inexperience with html has been slowing me down in the process of building the templates. I plan on finishing all the necessary functionalities that correspond to the functional requirement I was assigned, which is creating, deleting, and visualizing reading lists and its contents. 
 
 ## Santiago Neusa
 **Last week**
