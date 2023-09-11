@@ -96,6 +96,11 @@ I've been trying to comprehend the design of the deployment diagram but it has b
 **Obstacles:**
 - At the moment, I haven't fully understood the requirements for the upcoming submission, so I need to carefully review the instructions to clarify any doubts I might have.
 ## Jhonnathan Ocampo
+During this week my main focus was on delving into the documentation of the Google Books API. However, this endeavor came with its fair share of challenges. I encountered difficulties primarily because I was not initially familiar with the intricacies of the API, and I also came across outdated information, which further complicated matters.
+
+In addition to working with the Google Books API, I spent a considerable amount of time exploring the OpenAI API. This involved conducting tests on how to efficiently gather information via a form, standardize it, and then send it as a prompt to the API. The ultimate goal of these tests was to generate relevant content that could be seamlessly integrated into our project.
+
+These tasks not only broadened my knowledge but also provided valuable insights into the intricacies of these APIs. Moving forward, I plan to leverage this newfound understanding to contribute more effectively to our project's development.
 
 # Week 8 - September 07
 ## Manuela Castaño
