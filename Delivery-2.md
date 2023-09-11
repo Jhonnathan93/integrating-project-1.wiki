@@ -10,5 +10,5 @@
 
 # 2. Mockups
 
-#3. Video
+# 3. Video
 
