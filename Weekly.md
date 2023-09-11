@@ -85,6 +85,7 @@ We engaged in a productive discussion with the project managers, where we succin
 
 # Week 7 - August 31
 ## Manuela Castaño
+I've been trying to comprehend the design of the deployment diagram but it has been difficult. UML diagrams are usually very strict in their components, associations, etc. So I've been trying to look at examples and analyze to a deeper level the environments in which our web application will live. I also started coding the necessary models and some view functions for the functionality of Reading Lists. So far, trying to understand the many to many relationship between books and reading lists has been very confusing to me. Procrastination is another factor that has affected my work performance. I plan on finishing the diagram, and finishing the definition of models.
 ## Santiago Neusa
 **Last Week's Activities:**
 - I researched the ChatGPT API and somewhat resolved the GitHub issue I had been facing.
