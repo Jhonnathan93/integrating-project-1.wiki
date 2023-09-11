@@ -2,7 +2,7 @@
 
 # 1. Achitecture & Data
 ## 1.1. Deployment Diagram
-![deploymentt_diagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140737841/e2017549-49ca-4a4b-9c2d-6cbc97182d48)
+![deployment-diagram (1)](https://github.com/Jhonnathan93/integrating-project-1/assets/140737841/f8620ede-6834-4d54-a003-5326ff866e69)
 ## 1.2. Component Diagram
 ![Components](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/ee643b66-a106-4d04-8518-67cb60a1faf1)
 ## 1.3. Data Model
