@@ -98,6 +98,19 @@ We engaged in a productive discussion with the project managers, where we succin
 ## Manuela Castaño
 
 ## Santiago Neusa
+**Last week**
+
+Last week I started with the actual development of my requirements. in this case, my task was to create the platform login and the user profile page.
+
+Also, for the delivery I contributed with the realization of the data model and the correction of some requirements that we had not left well written under the standard that the teacher gave us.
+
+**This week**
+
+This week I will finish fulfilling my requirements (registration, login, logout and profile) and will record the video portion of my submission.
+
+**Problems**
+
+I still do not have full knowledge of how to perform the validations to complement the user verification with what my colleagues are doing. For example Manuela Castaño is developing the reading lists part, and for the moment I don't know how to make a user see only his reading lists.
 
 ## Jhonnathan Ocampo
 
