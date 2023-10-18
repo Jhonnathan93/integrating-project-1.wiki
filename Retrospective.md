@@ -17,3 +17,32 @@
 - **Writing Directly in GitHub Wiki:** Discontinue the practice of writing directly in the GitHub Wiki. While there are benefits, exploring alternative writing tools with assistance features is recommended.
 - **Last-Minute Sprint Work:** Avoid leaving tasks to the last weeks of the sprint. Consistent engagement throughout the sprint period prevents rushed, last-minute efforts.
 - **Unfulfilled Commitments:** Ensure that commitments made align with actual actions. Avoid making commitments that cannot be fulfilled, promoting transparency and accountability within the team.
+
+# Sprint 2
+## What We Should Keep Doing:
+
+
+## What We Should Start Doing:
+
+
+## What We Should Stop Doing:
+
+
+# Sprint 3
+## What We Should Keep Doing:
+
+
+## What We Should Start Doing:
+
+
+## What We Should Stop Doing:
+
+
+# Sprint 4
+## What We Should Keep Doing:
+
+
+## What We Should Start Doing:
+
+
+## What We Should Stop Doing:
