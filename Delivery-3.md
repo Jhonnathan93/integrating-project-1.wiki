@@ -11,7 +11,7 @@
 
 El nombre BookeNexus representa la idea de que la aplicación es un nexo o punto de conexión entre los amantes de la lectura y los libros. Su propósito es el de facilitar la búsqueda, el acceso y la interacción con libros de todas las categorías.
 ## Logo
-![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/22e89578-f688-4027-90a0-daa7a0b53d5c)
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/efb94df8-c4e1-4cd7-b18c-a57e596c3562)
 ## Color palette
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/da299ba3-815f-4958-98d4-48f00314b2a6)
 ## Eslogan
