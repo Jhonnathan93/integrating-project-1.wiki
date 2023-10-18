@@ -13,7 +13,7 @@ El nombre BookeNexus representa la idea de que la aplicación es un nexo o punto
 ## Logo
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/22e89578-f688-4027-90a0-daa7a0b53d5c)
 ## Color palette
-![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/34def7e7-606c-4e5c-ab49-271a4f7cf6fb)
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/da299ba3-815f-4958-98d4-48f00314b2a6)
 ## Eslogan
 "Abriendo libros, creando conexiones."
 # 4. Video
