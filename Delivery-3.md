@@ -10,4 +10,6 @@
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/22e89578-f688-4027-90a0-daa7a0b53d5c)
 ## Color palette
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/34def7e7-606c-4e5c-ab49-271a4f7cf6fb)
+## Eslogan
+"Abriendo libros, creando conexiones."
 # 4. Video
