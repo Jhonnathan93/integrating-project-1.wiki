@@ -131,6 +131,7 @@ During this week, my productivity was somewhat limited due to health issues and 
 ## Santiago Neusa
 
 ## Jhonnathan Ocampo
+In the week following our project delivery, there wasn't significant progress. This is an aspect we recognize as an area for improvement. Post-delivery periods can be challenging due to the physical and mental fatigue that follows a major project delivery.
 
 # Week 10 - September 21
 ## Manuela Castaño
@@ -138,6 +139,7 @@ During this week, my productivity was somewhat limited due to health issues and 
 ## Santiago Neusa
 
 ## Jhonnathan Ocampo
+We spent this week reevaluating our work plan. We carefully redefined the tasks associated with each function and allocated responsibilities based on a comprehensive understanding of the work requirements.
 
 # Week 11 - September 28
 ## Manuela Castaño
@@ -145,6 +147,7 @@ During this week, my productivity was somewhat limited due to health issues and 
 ## Santiago Neusa
 
 ## Jhonnathan Ocampo
+During this week, I undertook extensive testing and explored tools to facilitate one of our critical functions – the newsletter. However, two specific challenges emerged. First, we encountered concerns about the potential volume of emails that we may have to manage in the future, which could necessitate more robust tools. Second, we encountered difficulties with automating the scheduling of email deliveries.
 
 # Week 12 - October 05
 ## Manuela Castaño
@@ -152,6 +155,20 @@ During this week, my productivity was somewhat limited due to health issues and 
 ## Santiago Neusa
 
 ## Jhonnathan Ocampo
+What was accomplished:
+
+Developed a preliminary version of the newsletter sending application. However, automation features are pending.
+Made updates to the user model to enhance functionality.
+Implemented HTML improvements, including color adjustments, margin enhancements, and structural changes.
+Successfully completed the initial recommendations form.
+Introduced the analytics section, focusing on developing the Minimum Viable Product (MVP).
+Planned tasks for the coming week:
+
+Finalize the analytics module to enable more in-depth data analysis.
+Continue refining HTML elements, ensuring optimal color schemes, margins, and structural arrangements.
+Automate the newsletter module for streamlined content distribution.
+Begin work on the help and frequently asked questions section to provide users with guidance and information.
+Our project encountered recurring issues related to API keys, which are fundamental for the application's operation. We had to make frequent changes and, at times, reset these keys. Additionally, the database required several resets to address specific challenges.
 
 # Week 13 - October 12
 ## Manuela Castaño
