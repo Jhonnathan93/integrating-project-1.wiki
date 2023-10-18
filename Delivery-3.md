@@ -6,4 +6,7 @@
 ![Component diagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/7e0d263e-93fd-4c4d-b33d-02a744150f50)
 ## 1.3. Data Model
 # 2. Corporate Image
+## Logo
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/dc5e5ce1-7dcf-4efa-a1e3-4da9ad00cdea)
+
 # 4. Video
