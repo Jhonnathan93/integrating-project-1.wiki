@@ -7,6 +7,6 @@
 ## 1.3. Data Model
 # 2. Corporate Image
 ## Logo
-![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/dc5e5ce1-7dcf-4efa-a1e3-4da9ad00cdea)
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/22e89578-f688-4027-90a0-daa7a0b53d5c)
 
 # 4. Video
