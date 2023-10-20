@@ -3,7 +3,7 @@
 ![deployment-diagram (1)](https://github.com/Jhonnathan93/integrating-project-1/assets/140737841/1e8f73ba-f1e0-45f1-af09-b603b264d2ef)
 
 ## 1.2. Component Diagram
-![component-diagram v2](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/0054892f-aff7-42dd-a72c-3bedbbe7e360)
+![component-diagram v2](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/88fefb43-4817-4581-be12-8b58b4cb5bc5)
 
 ## 1.3. Data Model
 # 2. Corporate Image
