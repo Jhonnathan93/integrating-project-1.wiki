@@ -6,14 +6,18 @@
 ![Component diagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/7e0d263e-93fd-4c4d-b33d-02a744150f50)
 ## 1.3. Data Model
 # 2. Corporate Image
-## Nombre
+## Name
 **BookNexus**
-
-El nombre BookeNexus representa la idea de que la aplicación es un nexo o punto de conexión entre los amantes de la lectura y los libros. Su propósito es el de facilitar la búsqueda, el acceso y la interacción con libros de todas las categorías.
+The name BookeNexus represents the idea that the application is a nexus or connection point between lovers of reading and books. Its purpose is to facilitate search, access and interaction with books of all categories.
 ## Logo
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/efb94df8-c4e1-4cd7-b18c-a57e596c3562)
 ## Color palette
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/87ea6e0d-7085-4021-9bb6-50718019e51f)
-## Eslogan
+## Slogan
 "Abriendo libros, creando conexiones."
+## Evidence of the implementation of the corporate image
+Presence in the colors in the logo
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/d79620cd-7175-47d8-96ed-6c5b2f8db9a1)
+Presence in colors in the application
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/70a64245-9379-41c2-a049-5b6f9aa6fd33)
 # 4. Video
