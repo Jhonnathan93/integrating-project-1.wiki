@@ -16,8 +16,8 @@ The name BookeNexus represents the idea that the application is a nexus or conne
 ## Slogan
 "Abriendo libros, creando conexiones."
 ## Evidence of the implementation of the corporate image
-Presence in the colors in the logo
+Presence of the colors in the logo
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/d79620cd-7175-47d8-96ed-6c5b2f8db9a1)
-Presence in colors in the application
+Presence of colors in the application
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/70a64245-9379-41c2-a049-5b6f9aa6fd33)
 # 4. Video
