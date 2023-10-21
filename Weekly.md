@@ -196,7 +196,7 @@ As a team, we conducted a retrospective and prepared our presentation, and I ass
 
 # Week 14 - October 19
 ## Manuela Castaño
-I could only fulfill the Read Later requirement partially, but I made sure that what I did complete, was well done and organized. I was also in charge of the pitch and I feel like I did pretty well, so I'm proud of myself. I also corrected part of my deployment diagram and worked on the delivery documentation.
+Regarding the Read Later requirement, I could only fulfill it partially, but I made sure that what I did complete, was well done and organized. I was also in charge of the pitch and I feel like I did pretty well, so I'm proud of myself. I also corrected part of my deployment diagram and worked on the delivery documentation.
 
 ## Santiago Neusa
 The professor allowed us to submit until Friday, so since our week starts on Thursday, I included the finalization and details of the submission via GitHub.
