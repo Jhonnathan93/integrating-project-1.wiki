@@ -138,6 +138,7 @@ In the week following our project delivery, there wasn't significant progress. T
 
 # Week 10 - September 21
 ## Manuela Castaño
+We've spent time redefining our requirements and adding more as the necessity arises. There are a lot of things that we didn't know we would need to take into account when we first dived into this project. But we understand that we grow alongside the project, and it's necessary to write the steps to follow and goals in order to define correctly the scope of our project.
 
 ## Santiago Neusa
 After receiving feedback from the teacher, we realized that we needed to start including data analytics. So, we've been thinking about how we will incorporate it and what information we will display in our analytics module.
@@ -148,6 +149,7 @@ We spent this week reevaluating our work plan. We carefully redefined the tasks 
 
 # Week 11 - September 28
 ## Manuela Castaño
+Thanks to the teacher's advice, we started thinking about our identity and what our logo and slogan will be. Personally, I want to use dark blue as one of the main colors since that color gives me peace and makes me feel wise. I really like to design things, so I hope to make our website a little bit prettier everyday. It's a very important aspect for me, but the programming part of the design has been difficult since there are a lot of tools and ways to make a website pretty.
 
 ## Santiago Neusa
 This week, we had a meeting with the project managers, recorded a video, and discussed our ideas about data analytics with the teacher. She provided us with guidance and advice on how to apply data analytics to our project.
@@ -159,6 +161,7 @@ During this week, I undertook extensive testing and explored tools to facilitate
 
 # Week 12 - October 05
 ## Manuela Castaño
+I started looking into Bootstrap components like Modals, OffCanvas, Dropdowns and others, in order to make our website more usable and accessible, as well as organized. I also started the process of creating the default Read Later list. I also started the creation of the Profile view. It has been hard to code and I've been getting a lot of errors but i'm slowly improving.
 
 ## Santiago Neusa
 This was a vacation week, so I didn't make much progress. However, I worked on the database model "History," and I've already generated the data analytics graphs. What remains is to display them on a page in our application.
@@ -183,6 +186,7 @@ Our project encountered recurring issues related to API keys, which are fundamen
 
 # Week 13 - October 12
 ## Manuela Castaño
+Utilized this break time to try and meet the tasks that were assigned to me. However, the creation of the form to edit the profile has been hard to do, so I had to change a part of the Models in order to render the edit form correctly. Also, I was assigned to create the possibility of adding book to the read later list from the recommendations page, but it requires javascript queries and I know nothing about javascript so it has been really difficult.
 
 ## Santiago Neusa
 I did quite a bit of work this week since it was the week leading up to the deadline. I completed the requirements for "History," the data analytics, and with the help of Manuela Castaño, we worked on the requirement related to displaying and editing user profile information.
@@ -192,6 +196,7 @@ As a team, we conducted a retrospective and prepared our presentation, and I ass
 
 # Week 14 - October 19
 ## Manuela Castaño
+I could only fulfill the Read Later requirement partially, but I made sure that what I did complete, was well done and organized. I was also in charge of the pitch and I feel like I did pretty well, so I'm proud of myself. I also corrected part of my deployment diagram and worked on the delivery documentation.
 
 ## Santiago Neusa
 The professor allowed us to submit until Friday, so since our week starts on Thursday, I included the finalization and details of the submission via GitHub.
