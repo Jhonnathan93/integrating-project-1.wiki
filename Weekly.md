@@ -129,6 +129,8 @@ During this week, my productivity was somewhat limited due to health issues and 
 ## Manuela Castaño
 
 ## Santiago Neusa
+As this week is the presentation week, I dedicated myself to uploading the diagrams to GitHub, having a retrospective with my peers, and making the final commits before the presentation.
+Regarding the code, I focused on fixing aesthetic aspects, such as some buttons or ensuring that the header and footer on my screens were properly aligned, among other things. It wasn't about completing new requirements since I had already finished them.
 
 ## Jhonnathan Ocampo
 In the week following our project delivery, there wasn't significant progress. This is an aspect we recognize as an area for improvement. Post-delivery periods can be challenging due to the physical and mental fatigue that follows a major project delivery.
@@ -137,6 +139,8 @@ In the week following our project delivery, there wasn't significant progress. T
 ## Manuela Castaño
 
 ## Santiago Neusa
+After receiving feedback from the teacher, we realized that we needed to start including data analytics. So, we've been thinking about how we will incorporate it and what information we will display in our analytics module.
+We also conducted the sprint planning. This week, I will wrap up the user account section because there's a detail I need to address, and I'll be working with my colleagues on the brand identity, as we had our first class on that topic.
 
 ## Jhonnathan Ocampo
 We spent this week reevaluating our work plan. We carefully redefined the tasks associated with each function and allocated responsibilities based on a comprehensive understanding of the work requirements.
@@ -145,6 +149,9 @@ We spent this week reevaluating our work plan. We carefully redefined the tasks 
 ## Manuela Castaño
 
 ## Santiago Neusa
+This week, we had a meeting with the project managers, recorded a video, and discussed our ideas about data analytics with the teacher. She provided us with guidance and advice on how to apply data analytics to our project.
+In my case, as I'll be presenting the analytics with graphs, I need to start researching how to use Matplotlib and fetch the data from the model to create the graphs.
+I don't expect to make significant progress on the project this week because the deadline was extended, and I have other subjects to attend to.
 
 ## Jhonnathan Ocampo
 During this week, I undertook extensive testing and explored tools to facilitate one of our critical functions – the newsletter. However, two specific challenges emerged. First, we encountered concerns about the potential volume of emails that we may have to manage in the future, which could necessitate more robust tools. Second, we encountered difficulties with automating the scheduling of email deliveries.
@@ -153,6 +160,9 @@ During this week, I undertook extensive testing and explored tools to facilitate
 ## Manuela Castaño
 
 ## Santiago Neusa
+This was a vacation week, so I didn't make much progress. However, I worked on the database model "History," and I've already generated the data analytics graphs. What remains is to display them on a page in our application.
+
+In addition to that, I updated the ChatGPT model we were using for generating recommendations to the latest available version. This has provided a lot more recommendations, and their quality has improved.
 
 ## Jhonnathan Ocampo
 What was accomplished:
@@ -174,6 +184,8 @@ Our project encountered recurring issues related to API keys, which are fundamen
 ## Manuela Castaño
 
 ## Santiago Neusa
+I did quite a bit of work this week since it was the week leading up to the deadline. I completed the requirements for "History," the data analytics, and with the help of Manuela Castaño, we worked on the requirement related to displaying and editing user profile information.
+As a team, we conducted a retrospective and prepared our presentation, and I assisted the Project Management team in presenting our project in their class.
 
 ## Jhonnathan Ocampo
 
@@ -181,6 +193,9 @@ Our project encountered recurring issues related to API keys, which are fundamen
 ## Manuela Castaño
 
 ## Santiago Neusa
+The professor allowed us to submit until Friday, so since our week starts on Thursday, I included the finalization and details of the submission via GitHub.
+
+I reviewed my part to ensure it was in good shape and edited the video that serves as the presentation of the completed sprint.
 
 ## Jhonnathan Ocampo
 
