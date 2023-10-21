@@ -193,6 +193,18 @@ I did quite a bit of work this week since it was the week leading up to the dead
 As a team, we conducted a retrospective and prepared our presentation, and I assisted the Project Management team in presenting our project in their class.
 
 ## Jhonnathan Ocampo
+What was done? 
+
+This week was the sprint review so we worked to finalize details for it, trying to apply concepts that we previously saw in class we now have a file .env that makes it easier to process the api keys (something I had personally marked as difficult) 
+
+
+What obstacles did we have? 
+
+At the time of the review, an error occurred, this due to 2 main reasons for which it took responsibility: the lack of proper handling of exceptions and the lack of correct documentation of the code since one of the functionalities that I worked on failed under a specific situation that It happened in the middle of the review and my team did not know will happen
+
+What are we going to do? 
+
+For this last sprint, we proposed to completely change the page visually to make it more attractive, which is not within the requirements but is something that arises from the desire to develop something that is visually attractive. In addition to this, we will continue developing the functionalities established for this last sprint and in my personal way complete the requirement that I left pending for this sprint that revolves around the newsletter
 
 # Week 14 - October 19
 ## Manuela Castaño
