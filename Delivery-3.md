@@ -6,6 +6,16 @@
 ![component-diagram v2](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/88fefb43-4817-4581-be12-8b58b4cb5bc5)
 
 ## 1.3. Data Model
+### Schema
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/5f621fd8-58b4-4943-8a0e-27210b318518)
+### Data Dictionary
+Although there are 8 tables present in the schema, 3 of them are auxiliary, leaving us with 5 that contribute value to the data dictionary, which are presented below.
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/d02a4a44-54b4-4f5c-a212-56bc36b59438)
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/ce3a38c6-cf05-45f7-aa31-2d03d682c8cf)
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/7210fe2b-eb9a-4aed-b83d-08da6fa51c87)
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/2861c5a9-9e27-4ddd-a4ed-40ebb304fae0)
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/12202fd7-5d53-464e-ab38-ecaceb27ae3e)
+
 # 2. Corporate Image
 ## Name
 **BookNexus**
@@ -22,3 +32,4 @@ Presence of the colors in the logo
 Presence of colors in the application
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/70a64245-9379-41c2-a049-5b6f9aa6fd33)
 # 4. Video
+https://www.youtube.com/watch?v=DJkcp9SiZ3s
