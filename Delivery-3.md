@@ -9,7 +9,7 @@
 # 2. Corporate Image
 ## Name
 **BookNexus**
-The name BookeNexus represents the idea that the application is a nexus or connection point between lovers of reading and books. Its purpose is to facilitate search, access and interaction with books of all categories.
+The name BookNexus represents the idea that the application is a nexus or connection point between lovers of reading and books. Its purpose is to facilitate search, access and interaction with books of all categories.
 ## Logo
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/efb94df8-c4e1-4cd7-b18c-a57e596c3562)
 ## Color palette
