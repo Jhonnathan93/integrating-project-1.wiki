@@ -127,6 +127,7 @@ During this week, my productivity was somewhat limited due to health issues and 
 
 # Week 9 - September 14
 ## Manuela Castaño
+This week I didn't accomplish a lot of tasks. I focused more on research and learning. We want to improve our web design and aesthetic so I've been learning about CSS and Bootstrap, especially. I recognize that the learning curve is really steep for us since there are a lot of new concepts coming all at once.
 
 ## Santiago Neusa
 As this week is the presentation week, I dedicated myself to uploading the diagrams to GitHub, having a retrospective with my peers, and making the final commits before the presentation.
