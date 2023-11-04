@@ -22,8 +22,11 @@ Although there are 8 tables present in the schema, 3 of them are auxiliary, leav
 The name BookNexus represents the idea that the application is a nexus or connection point between lovers of reading and books. Its purpose is to facilitate search, access and interaction with books of all categories.
 ## Logo
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/efb94df8-c4e1-4cd7-b18c-a57e596c3562)
+
 ## Color palette
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/87ea6e0d-7085-4021-9bb6-50718019e51f)
+![Captura de pantalla 2023-11-04 144633](https://github.com/Jhonnathan93/integrating-project-1/assets/140737841/728d5fb6-442e-4912-bed3-f0a5689fbdec)
+
 ## Slogan
 "Abriendo libros, creando conexiones."
 ## Evidence of the implementation of the corporate image
