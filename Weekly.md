@@ -234,10 +234,4 @@ I focused on finishing the Read Later requirement, since it was only done partia
 
 ## Jhonnathan Ocampo
 
-# Week 17 - November 09
-## Manuela Castaño
-
-## Santiago Neusa
-
-## Jhonnathan Ocampo
 
