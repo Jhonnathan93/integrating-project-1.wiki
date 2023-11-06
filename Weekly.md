@@ -221,6 +221,7 @@ What are we going to do?
 For this last sprint, we proposed to completely change the page visually to make it more attractive, which is not within the requirements but is something that arises from the desire to develop something that is visually attractive. In addition to this, we will continue developing the functionalities established for this last sprint and in my personal way complete the requirement that I left pending for this sprint that revolves around the newsletter
 # Week 15 - October 26
 ## Manuela Castaño
+I focused on finishing the Read Later requirement, since it was only done partially, and also try to complete the requirement that allows users to click on a button called "No recomendar" so that a specific book that they don't like, won't be recommended to them again. However, the functionality of those two buttons involve javascript scripts, which is something I know very little about, so I've had to learn a little bit more about that language and its relation to HTML. Right now, I've searched the internet in hopes of finding a lot of resources that will help me learn more about the creation of scripts.
 
 ## Santiago Neusa
 
