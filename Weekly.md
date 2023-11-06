@@ -229,6 +229,7 @@ I focused on finishing the Read Later requirement, since it was only done partia
 
 # Week 16 - November 02
 ## Manuela Castaño
+I was able to successfully finish the two requirements that were assigned to me. I tried to make some changes and improvements to the prompt, and we are all working as a team in order to be able to get the best results for the user. We hope to be able to have everything in perfect condition before the deadline. Additionally, we started working on the deployment which is the highest priority right now. I have also started working on the parts of the documentation for the Last Delivery that were assigned to me, like the Poster and the editing of the video. I had been assigned the Deployment Diagram in the earlier sprints, but since the teacher didn't make any corrections for it, I don't have to modify it or change anything about it. The bigger obstacles right now are the improvement of the chatgpt response, and knowing how to deploy our web application correctly.
 
 ## Santiago Neusa
 
