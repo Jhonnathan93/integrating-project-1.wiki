@@ -224,6 +224,17 @@ For this last sprint, we proposed to completely change the page visually to make
 I focused on finishing the Read Later requirement, since it was only done partially, and also try to complete the requirement that allows users to click on a button called "No recomendar" so that a specific book that they don't like, won't be recommended to them again. However, the functionality of those two buttons involve javascript scripts, which is something I know very little about, so I've had to learn a little bit more about that language and its relation to HTML. Right now, I've searched the internet in hopes of finding a lot of resources that will help me learn more about the creation of scripts.  However, I realized that it involved a lot more work than I had thought, since the creation of the functions for javascript are a little tricky, and I also realized that the feedback from those buttons had to be incorporated into the rest of the application; that means that if the user clicks on the "No recomendar" button, I have to take into account the details of that book, feed it to the chatgpt prompt, in order to prevent showing the user that recommendation. However, I am currently seeing some problems with the response of chatgpt, since it is not giving the user what we would expect.
 
 ## Santiago Neusa
+What did you do last week?
+Hours ago our team had the presentation of the third sprint. I talked about the analysis reports and history searches. Some corrections the professor gave us were adding dates to the analytics reports in order to make assumptions and studies about the data.  
+
+What are you going to do this week?
+Improve speed of the Google Books API request: At the moment the petition takes 8s, as the process can be parallelized I am going to reduce that time.
+Correct the graphics of the reports: As I said, the professor told me to add the date component to the graphics, so I am going to make a different reports page where the user can select when they want to start and end the analysis.
+ Web Application Deployment: Our team is going to present next week and a requirement is that our application needs to be on a server and have a functional connection. Also, we want to add a domain to our website so I am searching for information about that.
+
+Are there any obstacles in the way?
+The lack of knowledge about the things I have to do.
+The pressure of the last weeks of university.
 
 ## Jhonnathan Ocampo
 
@@ -232,6 +243,16 @@ I focused on finishing the Read Later requirement, since it was only done partia
 I was able to successfully finish the two requirements that were assigned to me. I tried to make some changes and improvements to the prompt, and we are all working as a team in order to be able to get the best results for the user. We hope to be able to have everything in perfect condition before the deadline. Additionally, we started working on the deployment which is the highest priority right now. I have also started working on the parts of the documentation for the Last Delivery that were assigned to me, like the Poster and the editing of the video. I had been assigned the Deployment Diagram in the earlier sprints, but since the teacher didn't make any corrections for it, I don't have to modify it or change anything about it. The bigger obstacles right now are the improvement of the chatgpt response, and knowing how to deploy our web application correctly.
 
 ## Santiago Neusa
+What did you do last week?
+On today's morning, we had a meeting with the professor where she asked about what is each person to do for this sprint, and told us to do the presentation next week,
+On the project, I finished the parallelization of Google API requests and started with a functional requirement that is about including computer vision in our system so the user can upload book covers and our application recognizes the title and the name of the author.
+
+What are you going to do this week?
+Try to finish the functional requirement I started and finish the UX/UI components for the final presentation.
+Also, we have to fill out a document for every sprint we have, so I am going to do the data model, complete the backlog, make an outline of the retrospective, and write the pitch of the presentation.
+
+Are there any obstacles in the way?
+We don't have enough time and so many things to do, but we think we can.
 
 ## Jhonnathan Ocampo
 
