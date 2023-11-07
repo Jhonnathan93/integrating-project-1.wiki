@@ -51,9 +51,16 @@ Making commits without valuable information. Sometimes, someone makes a commitme
 
 # Sprint 4
 ## What We Should Keep Doing:
-
+This was the last sprint but we have learned a lot of useful things to apply in other projects like the use of Git and GitHub to manage versions, develop an app using Django, requirements engineering, documentation, web app deployment, and multiple other important points to do a good project. 
 
 ## What We Should Start Doing:
-
+In this sprint, we started communicating more. Previously, we only discussed key project matters, neglecting important details that could make a difference.
+Deep on how the deployment platform for web applications works, and its virtual machines. 
+Learn how to do testing proofs on software.
+Expand the project scope.
 
 ## What We Should Stop Doing:
+We have mentioned it on numerous occasions, but it is difficult to apply due to lack of custom and nevertheless it is very important to keep in mind.
+Sometimes when we have problems with files due to version management, such as those that contain cache memory, we delete them because we do not know how to handle these types of errors and we simply pull to obtain the content that someone else was developing and that worked for them. On top of that, the comments we make when executing a commit are not the best.
+
+Regarding the scheduling of the project, there were several requirements that we were missing, due to complexity and organizational issues, since although we did what we had to do in previous sprints, perhaps by implementing better development techniques we would have been able to conclude with more features.
