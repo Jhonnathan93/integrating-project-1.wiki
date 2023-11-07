@@ -26,3 +26,15 @@
 
 # 5. Repository
 Here you can find the READme of the project. 
+
+# 6. Video
+
+# 7. Project Management
+## 7.1. Backlog
+
+## 7.2. Weekly Meetings
+
+## 7.3. Retrospective
+
+## 8. Sprint Review
+Maybe I can put here the pitch
