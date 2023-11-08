@@ -36,6 +36,8 @@
 ![DatabaseDiagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/da563b2b-d79f-4064-8f15-0eb64eabd653)
 ## Data Dictionary
 Although there are 7 tables present in the schema, 1 of them are auxiliary, leaving us with 6 that contribute value to the data dictionary, which are presented below.
+
+
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/930fbd04-4085-4da6-bf32-256563726013)
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/95dba46e-103d-4c17-bc77-763de2cab36b)
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/39410ea7-c496-4a1c-af80-e7b5cc160539)
