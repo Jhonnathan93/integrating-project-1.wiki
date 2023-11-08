@@ -1,17 +1,41 @@
 # 1. Project Requirements
 
-| Requirement Identifier | Requirement | Developed (Yes/No) |
+| **Requirement Identifier** | **Requirement** | **Developed (Yes/No)** |
 |-------------|-------------|-------------|
 | FR01 | Content | Yes |
 | FR02 | Content | No |
 | FR03 | Content | Yes |
+| FR04 | Content | Yes |
+| FR05 | Content | No |
+| FR06 | Content | Yes |
+| FR07 | Content | Yes |
+| FR08 | Content | No |
+| FR09 | Content | Yes |
+| FR010 | Content | Yes |
+| FR011 | Content | No |
+| FR012 | Content | Yes |
+| FR013 | Content | Yes |
+| FR014 | Content | No |
+| FR015 | Content | Yes |
+| FR016 | Content | Yes |
+| FR017 | Content | No |
+| FR018 | Content | Yes |
+| FR019 | Content | Yes |
+| FR020 | Content | No |
+| FR021 | Content | Yes |
+| FR022 | Content | Yes |
+| FR023 | Content | No |
+| FR024 | Content | Yes |
 
 # 2. Poster
 
 # 3. System Design
 
 ## 3.1. Data Model
+## Schema
 ![DatabaseDiagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/da563b2b-d79f-4064-8f15-0eb64eabd653)
+## Data Dictionary
+Although there are 7 tables present in the schema, 1 of them are auxiliary, leaving us with 6 that contribute value to the data dictionary, which are presented below.
 
 ## 3.2. Implementation View
 
@@ -19,23 +43,13 @@
 
 # 4. Usability Analysis
 
-| Coment/Observation | Possible Improvement Action | Improvement Implementation (Yes/No) |
+| **Coment/Observation** | **Possible Improvement Action** | I**mprovement Implementation (Yes/No**) |
 |-------------|-------------|-------------|
 | 1 | Content | Yes |
 | 2 | Content | No |
 | 3 | Content | Yes |
-
-# 5. Repository
-Here you can find the READme of the project. 
+| 4 | Content | Yes |
+| 5 | Content | No |
 
 # 6. Video
 
-# 7. Project Management
-## 7.1. Backlog
-
-## 7.2. Weekly Meetings
-
-## 7.3. Retrospective
-
-## 8. Sprint Review
-Maybe I can put here the pitch
