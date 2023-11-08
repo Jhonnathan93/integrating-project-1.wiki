@@ -33,7 +33,8 @@
 
 ## 3.1. Data Model
 ## Schema
-![DatabaseDiagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/da563b2b-d79f-4064-8f15-0eb64eabd653)
+![DatabaseDiagram (2)](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/5dfa3ce2-2ae7-463a-80ec-8124cee3546d)
+
 ## Data Dictionary
 Although there are 7 tables present in the schema, 1 of them are auxiliary, leaving us with 6 that contribute value to the data dictionary, which are presented below.
 
