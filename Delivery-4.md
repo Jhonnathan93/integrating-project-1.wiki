@@ -11,6 +11,7 @@
 # 3. System Design
 
 ## 3.1. Data Model
+![DatabaseDiagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/da563b2b-d79f-4064-8f15-0eb64eabd653)
 
 ## 3.2. Implementation View
 
