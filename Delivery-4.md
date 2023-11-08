@@ -40,6 +40,7 @@ Although there are 7 tables present in the schema, 1 of them are auxiliary, leav
 ## 3.2. Implementation View
 
 ## 3.3. Deployment View
+![deployment-diagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140737841/359da895-2dda-4965-bc43-928a78e7d9a9)
 
 # 4. Usability Analysis
 
