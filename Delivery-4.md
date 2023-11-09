@@ -47,6 +47,8 @@ Although there are 7 tables present in the schema, 1 of them are auxiliary, leav
 ![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140737806/2110df10-f3ac-49ea-8ccb-33d9a163c713)
 
 ## 3.2. Implementation View
+![image](https://github.com/Jhonnathan93/integrating-project-1/assets/140736911/84a7537c-4476-4e0c-8580-d1e5c6a99858)
+
 
 ## 3.3. Deployment View
 ![deployment-diagram](https://github.com/Jhonnathan93/integrating-project-1/assets/140737841/359da895-2dda-4965-bc43-928a78e7d9a9)
