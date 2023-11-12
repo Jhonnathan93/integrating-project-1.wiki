@@ -237,6 +237,9 @@ The lack of knowledge about the things I have to do.
 The pressure of the last weeks of university.
 
 ## Jhonnathan Ocampo
+Based on the review of the previous sprint, we focused on implementing the recommendations and improvements provided. These include adding time filters to elements linked to data analytics to ensure more accurate information. Additionally, efforts were directed towards addressing errors in the newsletter section.
+
+During a meeting with the professor, we charted the course for concluding this project in the best possible manner. We assessed the effort required for the remaining functionalities and deliberated on how to approach them. The persistent challenge, as always, is time. However, in a reflective conversation with the software engineering professor, it was emphasized that as software developers, we may never feel that we have delivered a truly complete product. There will always be a sense of wanting to continue refining and focusing on areas for improvement.
 
 # Week 16 - November 02
 ## Manuela Castaño
