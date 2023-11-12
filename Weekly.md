@@ -255,5 +255,7 @@ Are there any obstacles in the way?
 We don't have enough time and so many things to do, but we think we can.
 
 ## Jhonnathan Ocampo
+On a personal note, beyond the existing project requirements, we made a deliberate decision to also focus on enhancing the user experience and the design of the web application. Consequently, a significant portion of my time during this latest sprint was dedicated to refining the HTML files. This effort aimed not only to improve the aesthetics but also to incorporate more visual cues on each page. The goal was to ensure that, in terms of usability, users can easily comprehend the purpose of the application and the content on each page.
+As a final reflection, with the project nearing its completion in just a few days, it's evident that several requirements remain unfinished. Specifically, those related to gamifying the app have not been addressed, leading to a noticeable absence of any features in this regard within the application.
 
 
