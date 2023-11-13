@@ -58,11 +58,11 @@ Although there are 7 tables present in the schema, 1 of them are auxiliary, leav
 
 | **Coment/Observation** | **Possible Improvement Action** | I**mprovement Implementation (Yes/No**) |
 |-------------|-------------|-------------|
-| 1 | Content | Yes |
-| 2 | Content | No |
-| 3 | Content | Yes |
-| 4 | Content | Yes |
-| 5 | Content | No |
+| The sections related to data analytics could be enhanced by incorporating temporal filters. This would enable adjust the time period, providing more precise and relevant information. | Content | Yes |
+| Currently, the application redirects users to another page for book purchases. Having an integrated store directly in the application would enhance the user experience. | Content | No |
+| The load time for generating recommendations could be optimized to provide users with a faster and smoother experience. | Content | Yes |
+| Users might benefit from more explicit guidance during the recommendation process, especially if it's their first time using the platform. | Content | Yes |
+| User profiles could be enhanced by allowing users to add personal touches such as a short bio or the ability to add other users as friends | Content | No |
 
 # 6. Video
 
