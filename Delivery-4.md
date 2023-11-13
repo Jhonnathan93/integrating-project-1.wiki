@@ -64,4 +64,5 @@ Although there are 7 tables present in the schema, 1 of them are auxiliary, leav
 | User profiles could be enhanced by allowing users to add personal touches such as a short bio or the ability to add other users as friends |  Introduce personalization features for user profiles, allowing individuals to express their identity and preferences. This can contribute to a more engaging and community-oriented platform. | No |
 
 # 6. Video
+https://youtu.be/I5TefaIUpiU
 
