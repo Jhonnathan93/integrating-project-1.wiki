@@ -28,6 +28,8 @@
 | FR024 | Content | Yes |
 
 # 2. Poster
+![BookNexus infographic (2)](https://github.com/Jhonnathan93/integrating-project-1/assets/140737841/8a3060d0-f93c-42a1-b561-f098b005182d)
+
 
 # 3. System Design
 
